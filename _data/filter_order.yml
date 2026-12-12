@@ -1,0 +1,60 @@
+# Order of the chips in every filter list, most interesting first.
+# Anything not listed here is shown after these, alphabetically.
+
+# Media page
+outlet:
+  - Fox News
+  - Forbes
+  - The Register
+  - The Hacker News
+  - BleepingComputer
+  - Dark Reading
+  - SecurityWeek
+  - TechRadar
+  - The Next Web
+  - International Business Times
+  - SC Media
+  - Threatpost
+  - Help Net Security
+  - BankInfoSecurity (ISMG)
+  - eSecurity Planet
+  - Hackread
+  - Tech Times
+  - Canaltech (Brazil)
+  - iThome (Taiwan)
+  - Digital Whisper (issue 117)
+research:
+  - BragJack
+  - GlicJack
+  - WhatsApp XSS
+  - EMBRACE
+  - ThisBash
+  - Downloads
+  - Chromium CSP bypass
+  - Anti-debugging
+  - Commentary
+products:
+  - Chrome
+  - Gemini
+  - Claude
+  - WhatsApp
+  - Edge
+  - Claude Code
+  - Codex
+  - GitHub Copilot
+  - Cursor
+  - Comet
+  - VS Code
+  - Opera Neon
+  - Belgium eID
+
+# Videos page
+kind:
+  - conference
+  - podcast
+  - interview
+  - talk
+language:
+  - en
+  - he
+

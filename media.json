@@ -1,0 +1,7 @@
+---
+layout: null
+permalink: /media.json
+---
+[{% for m in site.data.media %}
+  {"title": {{ m.title | jsonify }}, "outlet": {{ m.outlet | jsonify }}, "date": "{{ m.date }}", "url": {{ m.url | jsonify }}, "research": {{ m.research | jsonify }}, "products": {{ m.products | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}
+]

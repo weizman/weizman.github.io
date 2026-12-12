@@ -1,0 +1,8 @@
+---
+layout: null
+permalink: /posts.json
+---
+{%- assign posts = site.posts | where: "enabled", true -%}
+[{% for post in posts %}
+  {"title": {{ post.title | jsonify }}, "url": "{{ site.url }}{{ post.url }}", "date": "{{ post.date | date: '%Y-%m-%d' }}", "section": {{ post.section | jsonify }}, "tags": {{ post.tags | join: '' | remove: ' ' | split: ',' | jsonify }}, "description": {{ post.description | strip_html | strip_newlines | jsonify }}, "image": {% if post.thumb %}"{{ site.url }}{{ post.thumb }}"{% else %}null{% endif %}, "original_url": {{ post.original_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}
+]

@@ -1,4 +1,5 @@
 ---
+section: projects
 enabled: true
 layout: post
 tags: Browser,Top,MetaMask,LavaMoat,Security,JavaScript,Research,Supply-Chain-Security
@@ -7,6 +8,7 @@ url: https://weizman.github.io/
 date: 18/07/2021
 description: Today I share my "side project" for the past year, three browser javascript security libraries that aim to perform as tools for creating web apps that are more resilient to and limiting of unwanted code execution such as XSS and javascript supply chain attacks - This is my contribution attempt to the JavaScript security ecosystem!
 keywords: browser, javascript, supply chain attack, security, xss, securely, snow, across
+thumb: /content/img/thumbs/securely-snow-across.jpg
 ---
 
 ## Introducing Securely 🔒, Snow ❄️ and Across ↔

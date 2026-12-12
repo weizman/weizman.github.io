@@ -1,0 +1,29 @@
+{%- comment -%}
+  Renders a list of posts grouped by year.
+  include.posts   - the posts to render (already filtered)
+  include.badges  - show the section label next to each post
+{%- endcomment -%}
+{%- assign by_year = include.posts | group_by_exp: "p", "p.date | date: '%Y'" -%}
+{%- for year in by_year %}
+<section class="year">
+  <h2 class="year-label">{{ year.name }}</h2>
+  <ul class="post-list">
+    {%- for post in year.items %}
+    <li data-tags="{{ post.tags | join: '' | remove: ' ' }}">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d" }}</time>
+      <div>
+        <a class="post-link" href="{{ post.url }}">{{ post.title }}</a>
+        {%- if include.badges and post.section %} <span class="badge">{{ post.section }}</span>{% endif %}
+        {%- if post.original_site %} <span class="badge badge-ext">via {{ post.original_site }}</span>{% endif %}
+        {%- if post.description %}
+        <p class="post-desc">{{ post.description | strip_html | truncatewords: 32 }}</p>
+        {%- endif %}
+      </div>
+      {%- if post.thumb %}
+      <a class="post-thumb" href="{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.thumb }}" alt="" loading="lazy" width="640" height="360"></a>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}

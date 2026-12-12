@@ -1,0 +1,7 @@
+---
+layout: null
+permalink: /videos.json
+---
+[{% for v in site.data.videos %}
+  {"title": {{ v.title | jsonify }}, "kind": {{ v.kind | jsonify }}, "venue": {{ v.venue | jsonify }}, "date": "{{ v.date }}", "url": {{ v.url | jsonify }}, "language": {{ v.language | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}
+]

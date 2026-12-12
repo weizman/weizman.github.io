@@ -1,0 +1,312 @@
+# Press coverage. Shown on /media/. Newest first.
+# research / products drive the filters. image: local cover in content/img/media/ (optional).
+
+- title: "Anthropic won't fix a Claude Dispatch flaw that could let attackers execute remote commands across corporate boundaries"
+  outlet: The Register
+  date: 2026-11-05
+  url: https://www.theregister.com/research/2026/11/05/anthropic-wont-fix-a-claude-dispatch-flaw-that-could-let-attackers-execute-remote-commands-across-corporate-boundaries/5307684
+  research: ThisBash
+  products: ["Claude"]
+  image: /content/img/media/c29bbce4a31e.jpg
+
+- title: "Malicious Browser Extensions Could Use Claude Dispatch to Run Code on Users' Computers"
+  outlet: The Hacker News
+  date: 2026-11-05
+  url: https://thehackernews.com/2026/11/malicious-browser-extensions-could-use.html
+  research: ThisBash
+  products: ["Claude"]
+  image: /content/img/media/cea41b0360f6.jpg
+
+- title: "Devs Hit by Trojanized Claude Code Extension for Cursor"
+  outlet: Dark Reading
+  date: 2026-10-30
+  url: https://www.darkreading.com/cyberattacks-data-breaches/devs-trojanized-claude-code-extension-cursor
+  research: Commentary
+  products: ["Cursor", "Claude Code"]
+  image: /content/img/media/ac7367a35b67.jpg
+
+- title: "Researchers find bugs in 5 AI developer tools, with OpenAI and Microsoft flaws still unpatched"
+  outlet: The Register
+  date: 2026-10-29
+  url: https://www.theregister.com/security/2026/10/29/researchers-find-bugs-in-5-ai-developer-tools-with-openai-and-microsoft-flaws-still-unpatched/5306508
+  research: EMBRACE
+  products: ["Cursor", "GitHub Copilot", "Codex", "VS Code", "Claude"]
+  image: /content/img/media/eee28578f735.jpg
+
+- title: "Researchers broke the browsers built into VS Code, Cursor, Copilot, Codex and Claude Desktop"
+  outlet: Help Net Security
+  date: 2026-10-29
+  url: https://www.helpnetsecurity.com/2026/10/29/research-ai-assistant-browser-vulnerabilities/
+  research: EMBRACE
+  products: ["Cursor", "GitHub Copilot", "Codex", "VS Code", "Claude"]
+  image: /content/img/media/42f121e2a91a.jpg
+
+- title: "EMBRACE Flaws in 5 AI Coding Tools Enable Code Execution and File Theft"
+  outlet: Hackread
+  date: 2026-10-29
+  url: https://hackread.com/embrace-flaws-ai-coding-tools-code-execution-theft/
+  research: EMBRACE
+  products: ["Cursor", "GitHub Copilot", "Codex", "VS Code", "Claude"]
+  image: /content/img/media/b4860d74ac26.jpg
+
+- title: "AI coding agents fall for malicious instructions planted in the Downloads folder"
+  outlet: Help Net Security
+  date: 2026-10-26
+  url: https://www.helpnetsecurity.com/2026/10/26/ai-coding-agents-malware-openai-codex/
+  research: Downloads
+  products: ["Codex", "Claude Code"]
+  image: /content/img/media/d91813384943.jpg
+
+- title: "AI coding agents hijacked using AGENTS.md file in Downloads folder"
+  outlet: BleepingComputer
+  date: 2026-10-25
+  url: https://www.bleepingcomputer.com/news/security/ai-coding-agents-hijacked-using-agentsmd-file-in-downloads-folder/
+  research: Downloads
+  products: ["Codex", "Claude Code"]
+  image: /content/img/media/9e8f060397f4.jpg
+
+- title: "In-the-Wild Attack Abuses AI Agents' Trust in Markdown"
+  outlet: Dark Reading
+  date: 2026-10-23
+  url: https://www.darkreading.com/application-security/in-the-wild-attack-ai-agents-trust-markdown
+  research: Downloads
+  products: ["Codex", "Claude Code"]
+  image: /content/img/media/c25a5812afa3.jpg
+
+- title: "Malicious browser extensions can hijack Gemini, Edge and Comet AI"
+  outlet: Fox News
+  date: 2026-09-28
+  url: https://www.foxnews.com/tech/malicious-browser-extensions-hijack-ai-assistants
+  research: BragJack
+  products: ["Chrome", "Gemini", "Edge", "Comet", "Opera Neon", "Claude"]
+  image: /content/img/media/f39d5c82fc4c.jpg
+
+- title: "BragJack Shows How Malicious Extensions Can Hijack AI Browser Agents"
+  outlet: eSecurity Planet
+  date: 2026-09-22
+  url: https://www.esecurityplanet.com/threats/news-bragjack-malicious-extensions-ai-browser-agents/
+  research: BragJack
+  products: ["Chrome", "Gemini", "Edge", "Comet", "Opera Neon", "Claude"]
+  image: /content/img/media/04f44bb9ee00.jpg
+
+- title: "Single Extension Hijacks AI Agents in Five Browsers Without Any User Clicks"
+  outlet: Tech Times
+  date: 2026-09-20
+  url: https://www.techtimes.com/articles/327778/20260920/single-extension-hijacks-ai-agents-five-browsers-without-any-user-clicks.htm
+  research: BragJack
+  products: ["Chrome", "Gemini", "Edge", "Comet", "Opera Neon", "Claude"]
+  image: /content/img/media/b2dbf9c9fb6f.jpg
+
+- title: "BragJack attacks hijack AI browser agents through malicious extensions"
+  outlet: BleepingComputer
+  date: 2026-09-19
+  url: https://www.bleepingcomputer.com/news/security/bragjack-attacks-hijack-ai-browser-agents-through-malicious-extensions/
+  research: BragJack
+  products: ["Chrome", "Gemini", "Edge", "Comet", "Opera Neon", "Claude"]
+  image: /content/img/media/f8afd4069f09.jpg
+
+- title: "New BragJack attack compromises 5 agentic browsers"
+  outlet: SC Media
+  date: 2026-09-17
+  url: https://www.scworld.com/brief/new-bragjack-attack-compromises-five-agentic-browsers
+  research: BragJack
+  products: ["Chrome", "Gemini", "Edge", "Comet", "Opera Neon", "Claude"]
+  image: /content/img/media/38c24f6734fe.jpg
+
+- title: "BragJack Attack Can Turn a Browser's Agentic AI Against It"
+  outlet: Dark Reading
+  date: 2026-09-16
+  url: https://www.darkreading.com/endpoint-security/bragjack-browser-agentic-ai
+  research: BragJack
+  products: ["Chrome", "Gemini", "Edge", "Comet", "Opera Neon", "Claude"]
+  image: /content/img/media/7c3e7bc9aef5.jpg
+
+- title: "One Extension Could Hijack AI Assistants Across Chrome, Comet, Edge, Opera Neon and Claude"
+  outlet: The Hacker News
+  date: 2026-09-17
+  url: https://thehackernews.com/2026/09/one-extension-could-hijack-ai.html
+  research: BragJack
+  products: ["Chrome", "Gemini", "Edge", "Comet", "Opera Neon", "Claude"]
+  image: /content/img/media/4bb4405e2752.jpg
+
+- title: "Gemini hacked three companies. The AI isn't the part that should scare you."
+  outlet: SC Media
+  date: 2026-09-25
+  url: https://www.scworld.com/perspective/gemini-hacked-three-companies-the-ai-isnt-the-part-that-should-scare-you
+  research: BragJack
+  products: ["Chrome", "Gemini", "Edge", "Comet", "Opera Neon", "Claude"]
+  image: /content/img/media/27e7b5da4a7a.jpg
+
+- title: "Belgium's eID Authentication Opens Citizen Accounts to RCE"
+  outlet: Dark Reading
+  date: 2026-08-11
+  url: https://www.darkreading.com/application-security/belgium-eid-authentication-citizen-accounts-rce
+  research: Commentary
+  products: ["Belgium eID"]
+  image: /content/img/media/556d5b385151.jpg
+
+- title: "Chrome Patches Bug That Let Extensions Spy Via Gemini"
+  outlet: BankInfoSecurity (ISMG)
+  date: 2026-03-13
+  url: https://www.bankinfosecurity.com/chrome-patches-bug-that-let-extensions-spy-via-gemini-a-30990
+  research: GlicJack
+  products: ["Chrome", "Gemini"]
+  image: /content/img/media/ab4519632524.jpg
+
+- title: "Extensão falsa no Chrome usa Gemini para roubar arquivos do seu PC"
+  outlet: Canaltech (Brazil)
+  date: 2026-03-04
+  url: https://canaltech.com.br/seguranca/extensao-falsa-no-chrome-usa-gemini-para-roubar-arquivos-do-seu-pc/
+  research: GlicJack
+  products: ["Chrome", "Gemini"]
+  image: /content/img/media/5536bac2ff99.jpg
+
+- title: "Chrome AI panel became privilege escalator for extensions"
+  outlet: The Register
+  date: 2026-03-03
+  url: https://www.theregister.com/security/2026/03/03/chrome-ai-panel-became-privilege-escalator-for-extensions/5202968
+  research: GlicJack
+  products: ["Chrome", "Gemini"]
+  image: /content/img/media/fc5b75eec8fc.jpg
+
+- title: "New Chrome Vulnerability Let Malicious Extensions Escalate Privileges via Gemini Panel"
+  outlet: The Hacker News
+  date: 2026-03-03
+  url: https://thehackernews.com/2026/03/new-chrome-vulnerability-let-malicious.html
+  research: GlicJack
+  products: ["Chrome", "Gemini"]
+  image: /content/img/media/1421506e9426.jpg
+
+- title: "Bug in Google's Gemini AI Panel Opens Door to Hijacking"
+  outlet: Dark Reading
+  date: 2026-03-02
+  url: https://www.darkreading.com/endpoint-security/bug-google-gemini-ai-panel-hijacking
+  research: GlicJack
+  products: ["Chrome", "Gemini"]
+  image: /content/img/media/4adc673db4c6.jpg
+
+- title: "Google Chrome 143 Security Bypass — 3 Billion Users At Risk"
+  outlet: Forbes
+  date: 2026-01-08
+  url: https://www.forbes.com/sites/daveywinder/2026/01/08/google-chrome-143-security-bypass---3-billion-users-at-risk/
+  research: GlicJack
+  products: ["Chrome", "Gemini"]
+  image: /content/img/media/06d4d50174f1.jpg
+
+- title: "How This Chrome, Edge And Opera Security Bug Left Users At Risk—For A Whole Year"
+  outlet: Forbes
+  date: 2020-08-11
+  url: https://www.forbes.com/sites/daveywinder/2020/08/11/how-this-chrome-edge-and-opera-security-bug-left-billions-of-users-at-risk-for-a-whole-year-android-windows-mac/
+  research: Chromium CSP bypass
+  products: ["Chrome"]
+  image: /content/img/media/496a21e0c8f0.jpg
+
+- title: "研究人員揭露Chromium內容安全政策繞過漏洞"
+  outlet: iThome (Taiwan)
+  date: 2020-08-11
+  url: https://www.ithome.com.tw/news/139321
+  research: Chromium CSP bypass
+  products: ["Chrome"]
+  image: /content/img/media/84562a004c78.jpg
+
+- title: "Google Chrome Bug Could Let Hackers Bypass CSP Protection; Update Web Browsers"
+  outlet: The Hacker News
+  date: 2020-08-10
+  url: https://thehackernews.com/2020/08/chrome-csp-bypass.html
+  research: Chromium CSP bypass
+  products: ["Chrome"]
+  image: /content/img/media/1ea926d6ed71.jpg
+
+- title: "Google Chrome Browser Bug Exposes Billions of Users to Data Theft"
+  outlet: Threatpost
+  date: 2020-08-10
+  url: https://threatpost.com/google-chrome-bug-data-theft/158217/
+  research: Chromium CSP bypass
+  products: ["Chrome"]
+
+- title: "Chrome 84 released with important security enhancements"
+  outlet: BleepingComputer
+  date: 2020-07-14
+  url: https://www.bleepingcomputer.com/news/google/chrome-84-released-with-important-security-enhancements/
+  research: Chromium CSP bypass
+  products: ["Chrome"]
+  image: /content/img/media/0461ffdbd5da.jpg
+
+- title: "Apple Loop: New iPhone Leaks, WhatsApp Opens Up iPhone, Apple Needs iPhone 9 Success"
+  outlet: Forbes
+  date: 2020-02-07
+  url: https://www.forbes.com/sites/ewanspence/2020/02/07/apple-news-headlines-leak-iphone-12-pro-iphone-9-success-pocast-whatsapp-exploit-security-macos-ios/
+  research: WhatsApp XSS
+  products: ["WhatsApp"]
+  image: /content/img/media/4dd77020b36f.jpg
+
+- title: "WhatsApp Security Warning For iPhone Users As One-Click Attack Risk Confirmed"
+  outlet: Forbes
+  date: 2020-02-06
+  url: https://www.forbes.com/sites/daveywinder/2020/02/06/whatsapp-security-warning-for-iphone-users-as-one-click-attack-risk-confirmed/
+  research: WhatsApp XSS
+  products: ["WhatsApp"]
+  image: /content/img/media/3ca82f3ea80a.jpg
+
+- title: "WhatsApp Security Flaw Enables Hackers To Read Stored Files On Any Device"
+  outlet: International Business Times
+  date: 2020-02-06
+  url: https://www.ibtimes.com/whatsapp-security-flaw-enables-hackers-read-stored-files-any-device-2916958
+  research: WhatsApp XSS
+  products: ["WhatsApp"]
+  image: /content/img/media/b63469f89b19.jpg
+
+- title: "Terrifying bug in WhatsApp allows hackers to steal files. So get patching all nine of you using it on the desktop"
+  outlet: The Register
+  date: 2020-02-05
+  url: https://www.theregister.com/security/2020/02/05/terrifying-bug-in-whatsapp-allows-hackers-to-steal-files-so-get-patching-all-nine-of-you-using-it-on-the-desktop/1161347
+  research: WhatsApp XSS
+  products: ["WhatsApp"]
+  image: /content/img/media/6062ab3d0649.jpg
+
+- title: "Vulnerability in WhatsApp Desktop Exposed User Files"
+  outlet: SecurityWeek
+  date: 2020-02-05
+  url: https://www.securityweek.com/vulnerability-whatsapp-desktop-app-exposed-user-files/
+  research: WhatsApp XSS
+  products: ["WhatsApp"]
+  image: /content/img/media/a1a8ceadf8e5.jpg
+
+- title: "WhatsApp fixed a bug in its desktop app that allowed access to files on your computer"
+  outlet: The Next Web
+  date: 2020-02-05
+  url: https://thenextweb.com/news/whatsapp-fixed-a-bug-in-its-desktop-app-that-allowed-access-to-files-on-your-computer
+  research: WhatsApp XSS
+  products: ["WhatsApp"]
+  image: /content/img/media/14c836652088.jpg
+
+- title: "WhatsApp Bug Allowed Attackers to Access the Local File System"
+  outlet: BleepingComputer
+  date: 2020-02-04
+  url: https://www.bleepingcomputer.com/news/security/whatsapp-bug-allowed-attackers-to-access-the-local-file-system/
+  research: WhatsApp XSS
+  products: ["WhatsApp"]
+  image: /content/img/media/e9dcacd74fbf.jpg
+
+- title: "WhatsApp Desktop patches major security vulnerability"
+  outlet: TechRadar
+  date: 2020-02-04
+  url: https://www.techradar.com/news/whatsapp-desktop-has-a-worrying-security-flaw
+  research: WhatsApp XSS
+  products: ["WhatsApp"]
+  image: /content/img/media/1dd0e51d9592.jpg
+
+- title: "This WhatsApp Bug Could Have Let Attackers Access Files On Your PCs"
+  outlet: The Hacker News
+  date: 2020-02-04
+  url: https://thehackernews.com/2020/02/hack-whatsapp-web.html
+  research: WhatsApp XSS
+  products: ["WhatsApp"]
+  image: /content/img/media/233173cc1fc4.jpg
+
+- title: "Javascript Anti Debugging Some Next Level Stuff"
+  outlet: Digital Whisper (issue 117)
+  date: 2020-04-30
+  url: https://www.digitalwhisper.co.il/files/Zines/0x75/DW117-3-JSAntiDebug.pdf
+  research: Anti-debugging
+  products: ["Chrome"]

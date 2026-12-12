@@ -1,0 +1,31 @@
+---
+layout: page
+title: Media
+permalink: /media/
+description: External media by Gal Weizman including discoveries, interviews,  lectures, talks and more
+keywords: Gal, Weizman, Browser, javascript, security, web, research, discoveries, interviews,  lectures, talks
+---
+
+
+{% include filter-bar.html target="media-grid" items=site.data.media groups="research:Research,products:Product,outlet:Outlet" %}
+
+<ul class="grid" id="media-grid">
+  {%- for m in site.data.media %}
+  <li data-research="{{ m.research }}" data-products="{{ m.products | join: '|' }}" data-outlet="{{ m.outlet }}">
+    <a class="card" href="{{ m.url }}">
+      {%- if m.image %}
+      <img src="{{ m.image }}" alt="" loading="lazy" width="640" height="360">
+      {%- else %}
+      <span class="card-placeholder">{{ m.outlet }}</span>
+      {%- endif %}
+      <span class="card-title">{{ m.title }}</span>
+    </a>
+    <span class="card-meta">{{ m.outlet }} &middot; {{ m.date | date: "%b %Y" }} &middot; {{ m.research }}</span>
+  </li>
+  {%- endfor %}
+</ul>
+
+<h2>Patents</h2>
+<ul>
+  <li><a href="https://patents.justia.com/patent/20210064685">Identifying a script that originates synchronous and asynchronous actions</a> - PerimeterX (2020)</li>
+</ul>

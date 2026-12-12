@@ -1,20 +1,48 @@
-# Dependencies
+# ---------------------------------------------------------------------------
+# DO NOT change `permalink`, `markdown` or post filenames: post URLs and heading
+# anchors depend on them, and tools/build.sh will fail on any URL/SEO regression.
+# ---------------------------------------------------------------------------
 markdown: CommonMarkGhPages
-highlighter:      pygments
-
-# Permalinks
-permalink:        pretty
-
-# Setup
-title:            Gal Weizman
-tagline:          'Blog'
-description:      '<a href="/">🏠</a> | <a href="https://github.com/weizman">Github</a> | <a href="https://twitter.com/weizmangal">Twitter</a> | <a href="https://www.linkedin.com/in/weizmangal/">Linkedin</a>'
-url:              https://weizman.github.io/
-baseurl:          /
-about:            /page-about
+highlighter: pygments
+permalink: pretty
 future: true
-
-paginate:         5000
 commonmark:
   options: ["SMART", "FOOTNOTES", "UNSAFE"]
   extensions: ["strikethrough", "autolink", "table"]
+
+title: Gal Weizman
+tagline: Blog
+description: Security research on browsers, JavaScript, extensions and AI agents.
+url: https://weizmangal.com
+baseurl: ""
+about: /page-about
+
+author:
+  name: Gal Weizman
+  x: WeizmanGal
+  github: weizman
+  linkedin: weizmangal
+
+# Sections shown in the top nav, in order. A post joins one with `section: <key>`.
+sections:
+  - key: vulnerabilities
+    title: Vulnerabilities
+    url: /vulnerabilities/
+    blurb: Vulnerabilities I found and disclosed, with CVEs, write-ups and PoCs.
+  - key: research
+    title: Research
+    url: /research/
+    blurb: Deep dives into browser and JavaScript internals, realms, anti-debugging and the client-side attack surface - plus opinions on where security is heading.
+  - key: projects
+    title: Projects
+    url: /projects/
+    blurb: Open source security tools and experiments.
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, enabled: true }
+
+exclude:
+  - tools
+  - CLAUDE.md
+  - _site

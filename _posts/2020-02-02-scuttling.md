@@ -1,4 +1,5 @@
 ---
+section: research
 enabled: true
 layout: post
 tags: Top,Security,JavaScript,Research,Supply-Chain-Security,The-Client-Side,Browser,MetaMask,LavaMoat,Web3,Featured-on-X
@@ -7,6 +8,7 @@ url: https://weizman.github.io/
 date: 30/06/2023
 description: A series exploring the JavaScript security stack of the MetaMask browser wallet (part 1 - LavaMoat scuttling)
 keywords: metamask, lavamoat, snow, browser, security, extensions, javascript, iframe, xss, supply chain, research, keylogging, csp, scuttling
+thumb: /content/img/thumbs/scuttling.jpg
 ---
 
 <style>

@@ -1,0 +1,45 @@
+{
+  "/": {
+    "description": "was empty; added the site description"
+  },
+  "/404.html": {
+    "description": "was empty; added the site description"
+  },
+  "/2020/02/02/events/": {
+    "description": "was empty (unlisted draft); now falls back to the site description"
+  },
+  "/2020/02/02/list-events/": {
+    "description": "was empty (unlisted draft); now falls back to the site description"
+  },
+  "/2021/07/18/securely-snow-across/": {
+    "description": "old template did not escape quotes, so the description was cut off at the first \"; now the full front-matter description"
+  },
+  "/2023/04/09/snyk-xss/": {
+    "description": "old template did not escape quotes, so the description was cut off at the first \"; now the full front-matter description"
+  },
+  "/2023/04/10/snyk-xss/": {
+    "description": "old template did not escape quotes, so the description was cut off at the first \"; now the full front-matter description"
+  },
+  "/atom.xml": {
+    "content": "generated every build (timestamps); entry ids keep the original weizman.github.io prefix so readers don't re-show old posts"
+  },
+  "/sitemap.xml": {
+    "content": "was a stale hand-made 2023 file listing 404 URLs and missing most posts; now generated from the posts"
+  },
+  "/README.md": {
+    "content": "repo readme (not linked anywhere); rewritten with authoring instructions"
+  },
+  "/page-about/": {
+    "title": "About page retired at the owner's request (Dec 2026); URL kept alive as a noindex redirect to / so existing links don't 404",
+    "description": "About page retired at the owner's request (Dec 2026); URL kept alive as a noindex redirect to / so existing links don't 404",
+    "keywords": "About page retired at the owner's request (Dec 2026); URL kept alive as a noindex redirect to / so existing links don't 404"
+  },
+  "/page-public/": {
+    "title": "Media page moved to /media/ (Dec 2026); /page-public/ kept as a noindex redirect with canonical -> /media/ so links and ranking carry over",
+    "description": "Media page moved to /media/ (Dec 2026); /page-public/ kept as a noindex redirect with canonical -> /media/ so links and ranking carry over",
+    "keywords": "Media page moved to /media/ (Dec 2026); /page-public/ kept as a noindex redirect with canonical -> /media/ so links and ranking carry over"
+  },
+  "/robots.txt": {
+    "content": "Sitemap line pointed at weizman.github.io (a different host than the site, so crawlers ignored it); now https://weizmangal.com/sitemap.xml"
+  }
+}

@@ -39,3 +39,7 @@ validation-report.json
 
 # Folders to ignore
 node_modules
+
+# Python bytecode (tools/)
+__pycache__/
+*.pyc

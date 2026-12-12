@@ -12,6 +12,10 @@
           {%- endfor %}
           <a href="/media/"{% if page.url == '/media/' %} aria-current="page"{% endif %}>Media</a>
           <a href="/videos/"{% if page.url == '/videos/' %} aria-current="page"{% endif %}>Videos</a>
+          <span class="nav-sep" aria-hidden="true">|</span>
+          <a class="nav-ext" href="https://x.com/{{ site.author.x }}" rel="me">X</a>
+          <a class="nav-ext" href="https://github.com/{{ site.author.github }}" rel="me">GitHub</a>
+          <a class="nav-ext" href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" rel="me">LinkedIn</a>
         </nav>
       </div>
     </header>

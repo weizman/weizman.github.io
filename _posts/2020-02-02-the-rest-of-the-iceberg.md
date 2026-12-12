@@ -1,4 +1,5 @@
 ---
+section: research
 enabled: true
 layout: post
 tags: Top,Security,JavaScript,Research,Supply-Chain-Security,Browser,Vulnerabilities,The-Client-Side
@@ -8,6 +9,7 @@ date: 07/05/2026
 description: Everyone frames extensions as a threat to websites, but that's just the tip of the iceberg. I'd like to break down three overlooked attack classes - WAX, XAB, and XAOS - that reshape how I think about browser and endpoint security.
 image: iceberg1.jpg
 
+thumb: /content/img/thumbs/the-rest-of-the-iceberg.jpg
 ---
 
 ![](/content/img/iceberg1.jpg)

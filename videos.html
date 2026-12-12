@@ -1,0 +1,26 @@
+---
+layout: default
+title: Videos
+description: Talks, conference sessions, podcasts and interviews with Gal Weizman on browser, JavaScript, extension and AI agent security.
+---
+<header class="page-header">
+  <h1>Videos</h1>
+</header>
+
+{% include filter-bar.html target="video-grid" items=site.data.videos groups="kind:Type,language:Language" %}
+
+<ul class="grid" id="video-grid">
+  {%- for v in site.data.videos %}
+  <li data-kind="{{ v.kind }}" data-language="{{ v.language }}">
+    <a class="card" href="{{ v.url }}">
+      {%- if v.youtube_id %}
+      <img src="https://i.ytimg.com/vi/{{ v.youtube_id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+      {%- else %}
+      <span class="card-placeholder">{{ v.venue | split: " (" | first }}</span>
+      {%- endif %}
+      <span class="card-title">{{ v.title }}</span>
+    </a>
+    <span class="card-meta">{{ v.kind | capitalize }} &middot; {{ v.venue | split: " (" | first }} &middot; {{ v.date | date: "%b %Y" }}</span>
+  </li>
+  {%- endfor %}
+</ul>

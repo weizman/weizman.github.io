@@ -1,0 +1,31 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# Gal Weizman
+
+> Security researcher focused on browsers, JavaScript internals, browser extensions and AI agents. Found and disclosed vulnerabilities in Chrome, Edge, WhatsApp, Gemini in Chrome, Claude, Cursor, Codex and others; created Snow (acquired by Consensys, part of MetaMask's LavaMoat). This file is a compact index for AI agents; every page is plain server-rendered HTML.
+
+Machine-readable data: [posts.json]({{ site.url }}/posts.json) · [media.json]({{ site.url }}/media.json) (press coverage) · [videos.json]({{ site.url }}/videos.json) (talks, podcasts) · [llms-full.txt]({{ site.url }}/llms-full.txt) (all posts as text) · [Atom feed]({{ site.url }}/atom.xml) · [sitemap]({{ site.url }}/sitemap.xml)
+
+## Highlights
+{% for h in site.data.highlights %}
+- **{{ h.title }}** ({{ h.year }}): {{ h.text | strip_newlines | replace: "](/", "](https://weizmangal.com/" }}
+{%- endfor %}
+{% for s in site.sections %}
+## {{ s.title }}
+{% assign posts = site.posts | where: "section", s.key | where: "enabled", true %}
+{%- for post in posts %}
+- [{{ post.title }}]({{ site.url }}{{ post.url }}) ({{ post.date | date: "%Y-%m-%d" }}{% if post.original_site %}, mirrored from {{ post.original_site }}: {{ post.original_url }}{% endif %}){% if post.description %}: {{ post.description | strip_html | strip_newlines }}{% endif %}
+{%- endfor %}
+{% endfor %}
+## Media
+
+- [Press coverage]({{ site.url }}/media/): {{ site.data.media | size }} articles (Fox News, Forbes, The Register, The Hacker News, BleepingComputer, Dark Reading, ...). Filterable by `?research=`, `?products=`, `?outlet=` (comma-separated). Full list: [media.json]({{ site.url }}/media.json)
+- [Videos]({{ site.url }}/videos/): {{ site.data.videos | size }} conference talks, podcasts and interviews. Filterable by `?kind=` and `?language=`. Full list: [videos.json]({{ site.url }}/videos.json)
+
+## Elsewhere
+
+- X: https://x.com/{{ site.author.x }}
+- GitHub: https://github.com/{{ site.author.github }}
+- LinkedIn: https://www.linkedin.com/in/{{ site.author.linkedin }}/

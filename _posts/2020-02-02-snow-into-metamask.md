@@ -1,4 +1,5 @@
 ---
+section: projects
 enabled: true
 layout: post
 tags: Browser,Top,MetaMask,LavaMoat,Security,JavaScript,Supply-Chain-Security
@@ -9,6 +10,7 @@ description: Here's why our very own Snow JS, a browser security technology, sho
 keywords: research, realms, security, iframe, window, JavaScript, MetaMask, LavaMoat, Snow, supply chain attacks
 image: snow-metamask-2.jpg
 
+thumb: /content/img/thumbs/snow-into-metamask.jpg
 ---
 
 > _By [Gal Weizman](https://github.com/weizman) [@MetaMask](https://github.com/metamask)_

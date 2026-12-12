@@ -1,4 +1,5 @@
 ---
+section: projects
 enabled: false
 layout: post
 tags:  Top,JavaScript,Research,The-Client-Side,Browser,LavaMoat

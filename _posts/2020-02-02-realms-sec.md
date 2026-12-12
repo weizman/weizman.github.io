@@ -1,4 +1,5 @@
 ---
+section: research
 enabled: true
 layout: post
 tags: Browser,Top,JavaScript,Research,Security,Supply-Chain-Security,The-Client-Side,Featured-on-X
@@ -9,6 +10,7 @@ description: Let's understand realms security
 keywords: research, realms, security, iframe, window, JavaScript
 image: realms.jpg
 
+thumb: /content/img/thumbs/realms-sec.jpg
 ---
 
 

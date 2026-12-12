@@ -1,57 +1,19 @@
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <script>
-    (function(redirects){
-      const old = location.href.split('?')[1];
-      const url = redirects[old];
-      if (url) location.href = url;
+    /* legacy URLs from the pre-2022 blog: /?<old-slug> */
+    (function (redirects) {
+      var url = redirects[location.href.split('?')[1]];
+      if (url) location.replace(url);
     }({
-      'WhatsApp-Vulnerability-Disclosure-Read-Permissions-From-The-File-System-(CVE-2019-18426)': 'https://weizman.github.io/page-whatsapp-vuln/',
-      'csp-bypass-vul': 'https://weizman.github.io/page-csp-vuln/',
-      'javascript-anti-debugging-some-next-level-shit-part-1': 'https://weizman.github.io/page-js-anti-debug-1/',
-      'javascript-anti-debugging-some-next-level-shit-part-2': 'https://weizman.github.io/page-js-anti-debug-2/',
+      'WhatsApp-Vulnerability-Disclosure-Read-Permissions-From-The-File-System-(CVE-2019-18426)': '/page-whatsapp-vuln/',
+      'csp-bypass-vul': '/page-csp-vuln/',
+      'javascript-anti-debugging-some-next-level-shit-part-1': '/page-js-anti-debug-1/',
+      'javascript-anti-debugging-some-next-level-shit-part-2': '/page-js-anti-debug-2/',
     }));
   </script>
-  
-  <link href="http://gmpg.org/xfn/11" rel="profile">
-  {% if page.canonical %}
-  <link rel="canonical" href="{{ page.canonical }}" />
-  {% endif %}
-  <meta name="author" content="Gal Weizman">
-  <meta property="og:type" name="type" content="article">
-  <meta property="og:site_name" content="Gal Weizman">
-  <meta property="og:image" name="image" content="https://weizman.github.io/content/img/previews/{{ page.image }}" />
-  <meta property="og:description" name="description" content="{{ page.description }}" />
-  <meta property="og:title" name="name" content="{{ page.title }}" />
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="440" /> 
-  <meta property="og:image:height" content="440" />
-
-  <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:site" content="@weizman">
-  <meta name="twitter:creator" content="@weizman">
-  <meta name="twitter:title" content="{{ page.title }}" />
-  <meta name="twitter:description" content="{{ page.description }}" />
-  <meta name="twitter:image:src" content="https://weizman.github.io/content/img/previews/{{ page.image }}" />
-
-  <meta name="apple-mobile-web-app-title" content="Gal Weizman">
-  <meta name="application-name" content="Gal Weizman">
-  
-  <meta property="forem:name" content="Gal Weizman">
-  <meta property="forem:logo" content="{{ site.baseurl }}/public/favicon.ico">
-  <meta property="forem:domain" content="weizman.github.io">
-  
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta http-equiv="content-type" content="text/html; charset=utf-8">
-  
-  <meta name="description" content="{{ page.description }}">
-  <meta name="keywords" content="{{ page.keywords }}">
-  
-  <meta name="last-updated" content="2022-11-10 19:33:05 UTC">
-  <meta name="user-signed-in" content="false">
-  
-  <!-- Enable responsiveness on mobile devices-->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-
+  {%- comment -%} <title> format is part of the SEO baseline - keep it. {%- endcomment -%}
   <title>
     {% if page.title == "Home" %}
       {{ site.title }} &middot; {{ site.tagline }}
@@ -59,18 +21,72 @@
       {{ page.title }} &middot; {{ site.title }}
     {% endif %}
   </title>
+  {%- assign desc = page.description | default: site.description -%}
+  {%- if page.image -%}
+    {%- if page.image contains "/" -%}{%- assign og_image = page.image | absolute_url -%}
+    {%- else -%}{%- assign og_image = "/content/img/previews/" | append: page.image | absolute_url -%}{%- endif -%}
+  {%- elsif page.thumb -%}{%- assign og_image = page.thumb | absolute_url -%}
+  {%- else -%}{%- assign og_image = "/content/img/pp.jpeg" | absolute_url -%}{%- endif -%}
+  {%- if page.canonical -%}{%- assign canonical = page.canonical -%}
+  {%- elsif page.original_url and page.original_canonical != false -%}{%- assign canonical = page.original_url -%}
+  {%- else -%}{%- assign canonical = page.url | absolute_url -%}{%- endif %}
+  <meta name="description" content="{{ desc | strip_html | strip_newlines | escape }}">
+  {%- if page.keywords %}
+  <meta name="keywords" content="{{ page.keywords | escape }}">
+  {%- endif %}
+  <meta name="author" content="{{ page.authors | default: site.author.name }}">
+  <link rel="canonical" href="{{ canonical }}">
 
-  <!-- CSS -->
-  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/poole.css">
-  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/syntax.css">
-  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/hyde.css">
-  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/extra.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT+Sans:400,400italic,700|Abril+Fatface">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{% if page.title == 'Home' %}{{ site.title }}{% else %}{{ page.title | escape }}{% endif %}">
+  <meta property="og:description" content="{{ desc | strip_html | strip_newlines | escape }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:image" content="{{ og_image }}">
+  {%- if page.layout == 'post' %}
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  {%- endif %}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@{{ site.author.x }}">
+  <meta name="twitter:creator" content="@{{ site.author.x }}">
 
-  <!-- Icons -->
-  <link rel="apple-touch-icon-precomposed" sizes="144x144" href="{{ site.baseurl }}/public/apple-touch-icon-144-precomposed.png">
-                                 <link rel="shortcut icon" href="{{ site.baseurl }}/public/favicon.ico">
-
-  <script async src_DISABLED="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1379968351324902" crossorigin="anonymous"></script>
-  
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/atom.xml">
+  <link rel="icon" href="/public/favicon.ico">
+  <link rel="apple-touch-icon" href="/public/apple-touch-icon-144-precomposed.png">
+  <meta name="theme-color" content="#f7faf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c130f" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
+  <link rel="alternate" type="text/plain" title="Index for AI agents" href="/llms.txt">
+  <link rel="alternate" type="application/json" title="Posts (JSON)" href="/posts.json">
+  {%- capture person -%}{ "@type": "Person", "@id": "{{ site.url }}/#person", "name": "Gal Weizman", "url": "{{ site.url }}/", "image": "{{ '/content/img/pp.jpeg' | absolute_url }}", "jobTitle": "Security researcher", "knowsAbout": ["Browser security", "JavaScript security", "Browser extensions security", "AI agent security", "Vulnerability research"], "sameAs": ["https://x.com/{{ site.author.x }}", "https://github.com/{{ site.author.github }}", "https://www.linkedin.com/in/{{ site.author.linkedin }}/"] }{%- endcapture -%}
+  {%- if page.url == "/" %}
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@graph": [
+      {{ person }},
+      { "@type": "WebSite", "@id": "{{ site.url }}/#website", "url": "{{ site.url }}/", "name": "{{ site.title }}", "author": { "@id": "{{ site.url }}/#person" } }
+    ] }
+  </script>
+  {%- elsif page.url == "/media/" or page.url == "/videos/" %}
+  {%- if page.url == "/media/" %}{% assign items = site.data.media %}{% else %}{% assign items = site.data.videos %}{% endif %}
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "CollectionPage", "name": {{ page.title | jsonify }}, "url": "{{ canonical }}", "about": {{ person }},
+      "mainEntity": { "@type": "ItemList", "numberOfItems": {{ items | size }}, "itemListElement": [
+        {%- for it in items %}{ "@type": "ListItem", "position": {{ forloop.index }}, "url": {{ it.url | jsonify }}, "name": {{ it.title | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}
+      ] } }
+  </script>
+  {%- endif %}
+  {%- if page.layout == 'post' %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ desc | strip_html | strip_newlines | jsonify }},
+      "datePublished": "{{ page.date | date_to_xmlschema }}",
+      "image": "{{ og_image }}",
+      "url": "{{ canonical }}",
+      "author": {{ person }}
+    }
+  </script>
+  {%- endif %}
 </head>

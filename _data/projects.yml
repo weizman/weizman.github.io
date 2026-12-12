@@ -1,0 +1,33 @@
+# Projects page. Order = display order. `post` links the write-up on this blog (optional).
+- name: Snow ❄️
+  url: https://github.com/lavamoat/snow
+  blurb: Secures same origin realms (iframes, popups, ...) by making sure every new realm gets the same protections as the top one. Built for MetaMask as part of LavaMoat.
+  post: /2023/01/04/intro-snow/
+- name: LavaDome
+  url: https://github.com/lavamoat/lavadome
+  blurb: Secure DOM tree isolation and encapsulation on top of Shadow DOM, so sensitive UI can't be read by other code in the page.
+- name: awesome-javascript-anti-debugging
+  url: https://github.com/weizman/awesome-javascript-anti-debugging
+  blurb: The collection of browser JavaScript anti-debugging techniques, including the ones I discovered.
+- name: awesome-javascript-realms-security
+  url: https://github.com/weizman/awesome-javascript-realms-security
+  blurb: Resources on JavaScript realms and why they are a blind spot for web app runtime security.
+- name: ProtoTree 🌳
+  url: https://weizmangal.com/ProtoTree/
+  blurb: Browse the entire JavaScript prototype chain as a tree, live in your browser.
+  post: /2023/07/27/proto-tree/
+- name: Shield
+  url: https://weizmangal.com/shield/
+  blurb: Shield your DOM against clobbering attacks.
+- name: Battlefield
+  url: https://weizmangal.com/Battlefield
+  blurb: Configure and simulate XSS and CSP environments for demos and testing.
+- name: chromium-downloader
+  url: https://weizmangal.com/chromium-downloader/
+  blurb: Download any Chromium build by version number.
+- name: postex
+  url: https://weizmangal.com/postex
+  blurb: Thread your thoughts, one post at a time.
+- name: map-events
+  url: https://github.com/weizman/map-events
+  blurb: Every GlobalEventHandlers event, mapped out across browsers.

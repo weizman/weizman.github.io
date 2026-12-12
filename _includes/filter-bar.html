@@ -1,0 +1,24 @@
+{%- comment -%}
+  Chip filters for a card grid.
+  include.target  - id of the grid whose <li data-*> items get filtered
+  include.groups  - "key:Label,key:Label"; each key must be a data-<key> attribute on the items
+  include.items   - the data array (to collect the values for each key)
+  Within a group chips are OR, across groups AND. State lives in the query string (?key=a,b).
+{%- endcomment -%}
+<div class="filters" data-target="{{ include.target }}">
+  {%- assign groups = include.groups | split: "," -%}
+  {%- for g in groups %}
+  {%- assign parts = g | split: ":" -%}
+  {%- assign key = parts[0] -%}
+  {%- assign values = include.items | map: key | uniq | sort -%}
+  <div class="filter-group" data-key="{{ key }}">
+    <span class="filter-label">{{ parts[1] }}</span>
+    <div class="filter-chips">
+      {%- assign order = site.data.filter_order[key] | default: empty -%}
+      {%- for v in order %}{% if values contains v %}<button type="button" data-value="{{ v }}" aria-pressed="false">{{ v }}</button>{% endif %}{% endfor %}
+      {%- for v in values %}{% if v and order contains v %}{% else %}{% if v %}<button type="button" data-value="{{ v }}" aria-pressed="false">{{ v }}</button>{% endif %}{% endif %}{% endfor %}
+    </div>
+  </div>
+  {%- endfor %}
+  <p class="filter-status" aria-live="polite"><span data-count></span> <button type="button" class="filter-clear" hidden>&times; clear filters</button></p>
+</div>

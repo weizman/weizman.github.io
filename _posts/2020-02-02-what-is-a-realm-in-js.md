@@ -1,4 +1,5 @@
 ---
+section: research
 enabled: true
 layout: post
 tags: Browser,Top,JavaScript,Research,
@@ -9,6 +10,7 @@ description: Realms are an old concept in the JavaScript ecosystem, but with the
 keywords: research, realms, security, iframe, window, JavaScript
 image: realms.jpg
 
+thumb: /content/img/thumbs/what-is-a-realm-in-js.jpg
 ---
 
 As part of my long term research around browser JavaScript security, in the past year I have been focusing specifically on [security for realms ⭐️](https://github.com/weizman/awesome-JavaScript-realms-security).

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-labelledby="ip-title ip-desc" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title id="ip-title">Five AI-assistant products, three impact landings</title>
+  <desc id="ip-desc">One broken assumption — that a harness trusts page content more than a browser does — lands three ways. Cursor reaches remote code execution via MAIN World IPC plus prompt injection. GitHub Copilot reaches address-bar spoofing via MAIN World IPC. Codex, VS Code and Claude Desktop share one full-disk read path: a page loaded via file:// can read any file on the OS by escaping through a WebWorker.</desc>
+
+  <rect x="0" y="0" width="1000" height="640" fill="#F7F2E6"/>
+
+  <defs>
+    <symbol id="browser-icon" viewBox="0 0 28 22">
+      <rect x="1" y="1" width="26" height="20" rx="3" fill="none" stroke="#33303A" stroke-width="1.8"/>
+      <line x1="1" y1="7" x2="27" y2="7" stroke="#33303A" stroke-width="1.8"/>
+      <circle cx="5.5" cy="4" r="1.1" fill="#33303A"/>
+      <circle cx="9" cy="4" r="1.1" fill="#33303A"/>
+      <circle cx="12.5" cy="4" r="1.1" fill="#33303A"/>
+    </symbol>
+  </defs>
+
+  <!-- legend: icon + text share the same vertical center -->
+  <g transform="translate(740, 18)">
+    <use href="#browser-icon" x="0" y="0" width="22" height="17"/>
+    <text x="30" y="8.5" font-size="13" fill="#6A6470" dominant-baseline="middle">= embedded browser</text>
+  </g>
+
+  <!-- ===== Band 1: RCE ===== -->
+  <rect x="40" y="48" width="920" height="150" rx="16" fill="#EDE5D3"/>
+  <text x="64" y="88" font-size="22" font-weight="600" fill="#14121A">Remote code execution</text>
+
+  <!-- chip Cursor: icon+label Y-centered in 52px chip -->
+  <rect x="64" y="112" width="200" height="52" rx="10" fill="#F7F2E6" stroke="#6A6470" stroke-width="1.5"/>
+  <use href="#browser-icon" x="78" y="128.5" width="24" height="19"/>
+  <text x="112" y="138" font-size="17" font-weight="600" fill="#14121A" dominant-baseline="middle">Cursor</text>
+
+  <line x1="284" y1="138" x2="406" y2="138" stroke="#E8C878" stroke-width="7" stroke-linecap="round"/>
+  <line x1="284" y1="138" x2="406" y2="138" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M406 131 L420 138 L406 145 Z" fill="#14121A"/>
+
+  <text x="440" y="128" font-size="16" font-weight="600" fill="#14121A">MAIN World IPC + Prompt Injection</text>
+  <text x="440" y="152" font-size="13" fill="#33303A">Page injects a chip into the agent; one Enter runs a shell command</text>
+
+  <!-- ===== Band 2: Address-bar spoof ===== -->
+  <rect x="40" y="218" width="920" height="150" rx="16" fill="#EDE5D3"/>
+  <text x="64" y="258" font-size="22" font-weight="600" fill="#14121A">Address-bar spoof</text>
+
+  <rect x="64" y="282" width="200" height="52" rx="10" fill="#F7F2E6" stroke="#6A6470" stroke-width="1.5"/>
+  <use href="#browser-icon" x="78" y="298.5" width="24" height="19"/>
+  <text x="112" y="308" font-size="16" font-weight="600" fill="#14121A" dominant-baseline="middle">GitHub Copilot</text>
+
+  <line x1="284" y1="308" x2="406" y2="308" stroke="#E8C878" stroke-width="7" stroke-linecap="round"/>
+  <line x1="284" y1="308" x2="406" y2="308" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M406 301 L420 308 L406 315 Z" fill="#14121A"/>
+
+  <text x="440" y="298" font-size="16" font-weight="600" fill="#14121A">MAIN World IPC</text>
+  <text x="440" y="322" font-size="13" fill="#33303A">Page lies about its own origin to the agent over a local channel</text>
+
+  <!-- ===== Band 3: Full-disk — three equal arrows ===== -->
+  <rect x="40" y="388" width="920" height="230" rx="16" fill="#EDE5D3"/>
+  <text x="64" y="428" font-size="22" font-weight="600" fill="#14121A">Full-disk read &amp; exfiltration</text>
+
+  <!-- Codex chip + arrow (center y=474) -->
+  <rect x="64" y="452" width="200" height="44" rx="10" fill="#F7F2E6" stroke="#6A6470" stroke-width="1.5"/>
+  <use href="#browser-icon" x="78" y="466.5" width="22" height="17"/>
+  <text x="112" y="474" font-size="16" font-weight="600" fill="#14121A" dominant-baseline="middle">Codex</text>
+  <line x1="284" y1="474" x2="406" y2="474" stroke="#E8C878" stroke-width="7" stroke-linecap="round"/>
+  <line x1="284" y1="474" x2="406" y2="474" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M406 467 L420 474 L406 481 Z" fill="#14121A"/>
+
+  <!-- VS Code chip + arrow (center y=528) -->
+  <rect x="64" y="506" width="200" height="44" rx="10" fill="#F7F2E6" stroke="#6A6470" stroke-width="1.5"/>
+  <use href="#browser-icon" x="78" y="520.5" width="22" height="17"/>
+  <text x="112" y="528" font-size="16" font-weight="600" fill="#14121A" dominant-baseline="middle">VS Code</text>
+  <line x1="284" y1="528" x2="406" y2="528" stroke="#E8C878" stroke-width="7" stroke-linecap="round"/>
+  <line x1="284" y1="528" x2="406" y2="528" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M406 521 L420 528 L406 535 Z" fill="#14121A"/>
+
+  <!-- Claude Desktop chip + arrow (center y=582) -->
+  <rect x="64" y="560" width="200" height="44" rx="10" fill="#F7F2E6" stroke="#6A6470" stroke-width="1.5"/>
+  <use href="#browser-icon" x="78" y="574.5" width="22" height="17"/>
+  <text x="112" y="582" font-size="16" font-weight="600" fill="#14121A" dominant-baseline="middle">Claude Desktop</text>
+  <line x1="284" y1="582" x2="406" y2="582" stroke="#E8C878" stroke-width="7" stroke-linecap="round"/>
+  <line x1="284" y1="582" x2="406" y2="582" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M406 575 L420 582 L406 589 Z" fill="#14121A"/>
+
+  <!-- shared mechanism copy, vertically centered on the middle arrow -->
+  <text x="440" y="508" font-size="16" font-weight="600" fill="#14121A">file:// + WebWorker escape</text>
+  <text x="440" y="532" font-size="13" fill="#33303A">A page loaded via file:// can read any file on the OS — even</text>
+  <text x="440" y="552" font-size="13" fill="#33303A">outside its own folder — by escaping through a WebWorker</text>
+</svg>

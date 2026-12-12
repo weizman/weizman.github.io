@@ -1,4 +1,5 @@
 ---
+section: vulnerabilities
 enabled: true
 layout: post
 tags: Browser,Top,CVEs,Vulnerabilities,Security,JavaScript,Research,
@@ -7,6 +8,7 @@ url: https://weizman.github.io/
 date: 14/02/2020
 description: WhatsApp Vulnerabilities Disclosure - Open Redirect + CSP Bypass + Persistent XSS + FS read permissions + potential for RCE! A super critical vulnerability discovery and breakdown to learn from and be aware of. Here's how it looks like when a highly used b2c product leaves so many users so vulnerable to a number of client side vulnerabilities.
 keywords: whatsapp, vulnerability, csp, open redirect, xss, rce, research, exploit, bounty
+thumb: /content/img/thumbs/whatsapp-vuln.jpg
 ---
 
 > tl;dr - This is the story of how I found and helped **Facebook** patch multiple security flaws in **WhatsApp**, all the way from a simple **Open-Redirect** through a **Persistent-XSS** and **CSP-bypass** to a full cross platforms **Read From The Local File System** on both Windows and Mac and got **12,500$** as a reward!

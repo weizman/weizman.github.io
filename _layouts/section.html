@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{%- assign section = site.sections | where: "key", page.section_key | first -%}
+{%- assign posts = site.posts | where: "section", page.section_key | where: "enabled", true -%}
+<header class="page-header">
+  <h1>{{ section.title }}</h1>
+</header>
+{{ content }}
+{% include post-list.html posts=posts %}

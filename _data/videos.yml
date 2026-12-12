@@ -1,0 +1,177 @@
+# Videos featuring Gal Weizman - newest first.
+# Titles are copied exactly from the YouTube player metadata (fetched 2026-12-12).
+# Dates are the event/recording date where a source states one; otherwise the YouTube upload date (see date_note).
+
+- title: "BSides2026 | Gal Weizman | BragJack: Hacking Top 5 Agentic Browsers - Without Prompt Injection"
+  kind: conference
+  venue: BSidesTLV 2026 ("Alice in AI Land"), Cyber Week 2026, Tel Aviv University (TAUVOD channel)
+  date: 2026-11-11
+  date_note: recording date stated in the video description; uploaded 2026-11-26
+  url: https://www.youtube.com/watch?v=znyIUZRsLxQ
+  language: en
+  youtube_id: znyIUZRsLxQ
+  confidence: confirmed
+
+- title: "A Single Extension Can Hack Chrome, Perplexity, Edge's AI Assistants"
+  kind: interview
+  venue: Security Report by Ax Sharma
+  date: 2026-09-24
+  date_note: upload date
+  url: https://www.youtube.com/watch?v=6Xpmjm9dKP4
+  language: en
+  youtube_id: 6Xpmjm9dKP4
+  confidence: confirmed
+
+- title: "We Hacked 5 of The World's Most Popular Browsers Using Their AI Assistants - Introducing BragJack"
+  kind: talk
+  venue: Forever Security (company channel)
+  date: 2026-09-16
+  date_note: upload date
+  url: https://www.youtube.com/watch?v=gO6PwG7yG1s
+  language: en
+  youtube_id: gO6PwG7yG1s
+  confidence: likely
+  note: 19-minute research video presenting his BragJack research on the Forever Security channel. The description does not name a presenter, and I could not get the transcript to confirm he is on camera or narrating.
+
+- title: "Gal Weizman @ ReactNext 24` |"
+  kind: conference
+  venue: ReactNext 2024
+  date: 2024-07-30
+  date_note: upload date. The talk is "What can traditional web application security learn from browser wallet extensions?"
+  url: https://www.youtube.com/watch?v=tZxnA0_jLVE
+  language: en
+  youtube_id: tZxnA0_jLVE
+  confidence: confirmed
+
+- title: "BlueHat IL 2024 - Gal Weizman - DOM Jungle - Can We Trust The UI?"
+  kind: conference
+  venue: BlueHat IL 2024 (Microsoft Israel R&D Center)
+  date: 2024-07-11
+  date_note: upload date. The event date was not verified.
+  url: https://www.youtube.com/watch?v=Ka735NJI_s8
+  language: en
+  youtube_id: Ka735NJI_s8
+  confidence: confirmed
+
+- title: "What Can Traditional Web App Security Learn From Browser Wallet Extensions? - Gal Weizman"
+  kind: conference
+  venue: OWASP Global AppSec Lisbon 2024 (OWASP Foundation)
+  date: 2024-06-28
+  date_note: event day from a search snippet of the sched.com day listing (sched.com refused direct fetches); uploaded 2024-07-10
+  url: https://www.youtube.com/watch?v=v-kPsabcrQc
+  language: en
+  youtube_id: v-kPsabcrQc
+  confidence: confirmed
+
+- title: "DOM Jungle - Can We Trust The UI? - Gal Weizman"
+  kind: conference
+  venue: OWASP Global AppSec Lisbon 2024 (OWASP Foundation)
+  date: 2024-06-28
+  date_note: event day not individually verified (Lisbon 2024 ran June 26-28); uploaded 2024-07-10
+  url: https://www.youtube.com/watch?v=4jZCdBjuJ-w
+  language: en
+  youtube_id: 4jZCdBjuJ-w
+  confidence: confirmed
+
+- title: "פרק #19 | אבטחה בזמן אמת עם גל ויצמן"
+  kind: podcast
+  venue: FEDs - Frontend community podcast (hosts Adir Kandel, Nir Argil)
+  date: 2024-05-06
+  date_note: upload date
+  url: https://www.youtube.com/watch?v=udMMoy6WaBA
+  language: he
+  youtube_id: udMMoy6WaBA
+  confidence: confirmed
+
+- title: "LavaDome - Secure DOM trees isolation and encapsulation leveraging ShadowDOM (By MetaMask)"
+  kind: talk
+  venue: Gal Weizman (own YouTube channel)
+  date: 2023-12-22
+  date_note: upload date
+  url: https://www.youtube.com/watch?v=5aw_blrX8iQ
+  language: en
+  youtube_id: 5aw_blrX8iQ
+  confidence: confirmed
+  note: Short (about 8 min) intro/demo of LavaDome uploaded to his own channel, not an event talk.
+
+- title: "WIP solution to avoid JavaScript realms security bypasses in web apps security tools"
+  kind: conference
+  venue: W3C Workshop "Secure the Web Forward" (virtual), W3C channel
+  date: 2023-09-27
+  date_note: the workshop ran 2023-09-26 to 28, and the exact day was not verified; uploaded 2023-10-04. This is his "Same Origin Concern" W3C pitch (see _posts/2020-02-02-w3c-realms.md).
+  url: https://www.youtube.com/watch?v=zxO9vW4qwns
+  alt_url: https://www.w3.org/2023/03/secure-the-web-forward/talks/realms.html
+  language: en
+  youtube_id: zxO9vW4qwns
+  confidence: confirmed
+
+- title: "גל ויצמן - פורצים לוואסטאפ מרחבי העולם | פודקאסט אסימטרי פרק 2"
+  kind: podcast
+  venue: Asymmetric Podcast (פודקאסט אסימטרי), episode 2
+  date: 2023-09-11
+  date_note: upload date
+  url: https://www.youtube.com/watch?v=CwrwfPTfOPQ
+  language: he
+  youtube_id: CwrwfPTfOPQ
+  confidence: confirmed
+
+- title: "JS Realms, Security Blank Spot - Gal Weizman"
+  kind: talk
+  venue: Wix Engineering Tech Talks
+  date: 2023-03-09
+  date_note: upload date
+  url: https://www.youtube.com/watch?v=I5XHgC55n10
+  language: en
+  youtube_id: I5XHgC55n10
+  confidence: confirmed
+
+- title: "MetaMask פודקאסט \"מדברים קריפטו\" - פרק #37"
+  kind: podcast
+  venue: Medabrim Crypto (CryptoJungle), Ben Samocha
+  date: 2023-03-08
+  date_note: upload date
+  url: https://www.youtube.com/watch?v=UMxMFa9DRzA
+  language: he
+  youtube_id: UMxMFa9DRzA
+  confidence: confirmed
+
+- title: "Global AppSec Dublin: JavaScript Realms: The Blank Spot In Web App Runtime Security - Gal Weizman"
+  kind: conference
+  venue: OWASP Global AppSec Dublin 2023 (OWASP Foundation)
+  date: 2023-02-27
+  date_note: upload date
+  url: https://www.youtube.com/watch?v=l2l_qnEhx3M
+  language: en
+  youtube_id: l2l_qnEhx3M
+  confidence: confirmed
+
+- title: "Runtime Security With Gal Weizman - JSJ 565"
+  kind: podcast
+  venue: JavaScript Jabber (Top End Devs)
+  date: 2023-01-18
+  date_note: upload date
+  url: https://www.youtube.com/watch?v=yV7gFN_HKWo
+  alt_url: https://topenddevs.com/podcasts/javascript-jabber/episodes/runtime-security-with-gal-weizman-jsj-565
+  language: en
+  youtube_id: yV7gFN_HKWo
+  confidence: confirmed
+
+- title: "Pwning WhatsApp   The Dark Side Of Web based Messaging Apps   Gal Weizman"
+  kind: conference
+  venue: OWASP Global AppSec (OWASP Foundation). The reupload by All Hacking Cons labels it "OWASP AppSec Virtual 2020".
+  date: 2021-11-04
+  date_note: upload date (the page-public.md list says 05/11/2021)
+  url: https://www.youtube.com/watch?v=YAHze5bKmek
+  language: en
+  youtube_id: YAHze5bKmek
+  confidence: confirmed
+
+- title: "Gal Weizman - Abusing SourceMappingURL @ in.dev #7"
+  kind: talk
+  venue: in.dev meetup #7
+  date: 2020-03-16
+  date_note: upload date
+  url: https://www.youtube.com/watch?v=KYhgCjfdr-M
+  language: en
+  youtube_id: KYhgCjfdr-M
+  confidence: confirmed

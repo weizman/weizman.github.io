@@ -2,40 +2,29 @@
 layout: default
 title: Home
 ---
-
 <meta name='impact-site-verification' value='03cbe70c-1616-4150-83d1-4989f3e42d95'>
-<script>
-  const msg = location.href.split('msg=')[1];
-  if (msg) alert(msg);
-</script>
-<div id="tags">
-  <span>Tags: </span>
-  <script src="/tags.js"></script>
-</div>
-<br><br>
-<div class="posts">
-  {% for post in paginator.posts %}
-  {% if post.enabled %}
-  <div name="{{ post.title }}" class="post">
-    <h1 class="post-title">
-      <a href="{{ post.url }}">
-        {{ post.title }}
-      </a>
-    </h1>
+{%- assign posts = site.posts | where: "enabled", true -%}
+<h1 class="visually-hidden">Gal Weizman - security research</h1>
 
-    <span class="post-date">{{ post.date | date_to_string }}</span>
+<section class="highlights" aria-labelledby="highlights-title">
+  <h2 id="highlights-title" class="section-label">Highlights</h2>
+  <ol>
+    {%- for h in site.data.highlights %}
+    <li>
+      {%- if h.thumb %}<img class="hl-thumb" src="{{ h.thumb }}" alt="" loading="lazy" width="640" height="360">{% endif %}
+      <p class="hl-head"><strong>{{ h.title }}</strong> <span class="hl-year">{{ h.year }}</span></p>
+      <div class="hl-text">{{ h.text | markdownify }}</div>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
 
-    {{ post.description }}
-  </div>
-  <script>
-    {
-      const tags = '{{ post.tags }}'.split(',');
-      let remove = true;
-      top.TAGS.SELECTED.forEach(tag1 => tags.forEach(tag2 => remove = remove && tag1 !== tag2));
-      if (remove && top.TAGS.SELECTED.length) document.getElementsByName(`{{ post.title }}`)[0].remove();
-      document.currentScript.remove();
-    }
-  </script>
-  {% endif %}
-  {% endfor %}
+<h2 class="section-label">All posts</h2>
+
+{%- comment -%} Old /?tags=X links (from the previous sidebar and shared URLs) still filter the list; see site.js. {%- endcomment %}
+<p class="tag-note" hidden>Showing posts tagged <strong data-tag-names></strong> &middot; <a href="/">show all</a></p>
+
+<div id="posts">
+  {% include post-list.html posts=posts badges=true %}
 </div>
+<p id="no-results" hidden>No posts with that tag.</p>

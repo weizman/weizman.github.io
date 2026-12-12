@@ -1,4 +1,5 @@
 ---
+section: research
 enabled: true
 layout: post
 image: snow-stops-playing-nice.jpg
@@ -8,6 +9,7 @@ url: https://weizman.github.io/
 date: 03/08/2023
 description: Today marks a big day in the life of Snow ❄️, where we come to the mature realization that in order for the project to stop chasing defensive security it has to take some bold steps at the cost of adoption and functional behaviour. Here, I attempt to lay out the process of trying, failing and learning the hard truth the hard way, and what should be our steps forward to find real security for same origin realms.
 keywords: browsers, javascript, web, security, csp, research, Snow, iframe
+thumb: /content/img/thumbs/snow-stops-playing-nice.jpg
 ---
 
 _Taken from the Pull Request that introduces this significant change [#133](https://github.com/LavaMoat/snow/pull/133#Motivation)_

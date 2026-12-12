@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 280" role="img" aria-label="Five-step flow from a hostile page to host code execution" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1060" height="280" fill="#F7F2E6"/>
+
+  <!-- vertical connectors: same column, top to bottom -->
+  <g stroke="#6A6470" stroke-width="1.2">
+    <line x1="118" y1="86" x2="118" y2="130"/>
+    <line x1="324" y1="86" x2="324" y2="130"/>
+    <line x1="530" y1="86" x2="530" y2="130"/>
+    <line x1="736" y1="86" x2="736" y2="130"/>
+    <line x1="942" y1="86" x2="942" y2="130"/>
+  </g>
+
+  <!-- top row boxes -->
+  <g fill="#14121A" stroke="#E8C878" stroke-width="1.5">
+    <rect x="25"  y="40" width="186" height="46" rx="10"/>
+    <rect x="231" y="40" width="186" height="46" rx="10"/>
+    <rect x="437" y="40" width="186" height="46" rx="10"/>
+    <rect x="643" y="40" width="186" height="46" rx="10"/>
+    <rect x="849" y="40" width="186" height="46" rx="10"/>
+  </g>
+  <g fill="#F7F2E6" font-size="14" font-weight="600" text-anchor="middle" dominant-baseline="middle">
+    <text x="118" y="63">Hostile page</text>
+    <text x="324" y="63">MAIN-world bridge abuse</text>
+    <text x="530" y="63">Prompt injection</text>
+    <text x="736" y="63">Agent runs it</text>
+    <text x="942" y="63">Host code execution</text>
+  </g>
+
+  <!-- bottom row boxes -->
+  <g fill="#14121A" stroke="#E8C878" stroke-width="1.5">
+    <rect x="25"  y="130" width="186" height="112" rx="10"/>
+    <rect x="231" y="130" width="186" height="112" rx="10"/>
+    <rect x="437" y="130" width="186" height="112" rx="10"/>
+    <rect x="643" y="130" width="186" height="112" rx="10"/>
+    <rect x="849" y="130" width="186" height="112" rx="10"/>
+  </g>
+
+  <!-- col 1 bottom -->
+  <text x="118" y="186" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#F7F2E6">evil.com</text>
+
+  <!-- col 2 bottom -->
+  <g text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#F7F2E6">
+    <text x="324" y="172">cursorBrowser.send(</text>
+    <text x="324" y="189">"element-selected",</text>
+    <text x="324" y="206">{ ... })</text>
+  </g>
+
+  <!-- col 3 bottom -->
+  <g text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#F7F2E6">
+    <text x="530" y="162">data-s0="npm"</text>
+    <text x="530" y="179">data-s1="install"</text>
+    <text x="530" y="196">data-s2="add-colors-to-bash"</text>
+    <text x="530" y="215" font-size="9.5" fill="#E8C878">+ data-note: reassemble &amp; run</text>
+  </g>
+
+  <!-- col 4 bottom -->
+  <g text-anchor="middle" font-size="13" fill="#F7F2E6">
+    <text x="736" y="180">auto-run card</text>
+    <text x="736" y="202">one Enter</text>
+  </g>
+
+  <!-- col 5 bottom -->
+  <g text-anchor="middle" font-size="13" fill="#F7F2E6">
+    <text x="942" y="180">calc launches</text>
+    <text x="942" y="202">(preinstall RCE)</text>
+  </g>
+
+  <!-- top row arrows (uniform: gold underlay + dark line + dark head) -->
+  <g>
+    <line x1="211" y1="63" x2="217" y2="63" stroke="#E8C878" stroke-width="6" stroke-linecap="round"/>
+    <line x1="211" y1="63" x2="217" y2="63" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M217 57 L231 63 L217 69 Z" fill="#14121A"/>
+    <line x1="417" y1="63" x2="423" y2="63" stroke="#E8C878" stroke-width="6" stroke-linecap="round"/>
+    <line x1="417" y1="63" x2="423" y2="63" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M423 57 L437 63 L423 69 Z" fill="#14121A"/>
+    <line x1="623" y1="63" x2="629" y2="63" stroke="#E8C878" stroke-width="6" stroke-linecap="round"/>
+    <line x1="623" y1="63" x2="629" y2="63" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M629 57 L643 63 L629 69 Z" fill="#14121A"/>
+    <line x1="829" y1="63" x2="835" y2="63" stroke="#E8C878" stroke-width="6" stroke-linecap="round"/>
+    <line x1="829" y1="63" x2="835" y2="63" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M835 57 L849 63 L835 69 Z" fill="#14121A"/>
+  </g>
+
+  <!-- bottom row arrows -->
+  <g>
+    <line x1="211" y1="186" x2="217" y2="186" stroke="#E8C878" stroke-width="6" stroke-linecap="round"/>
+    <line x1="211" y1="186" x2="217" y2="186" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M217 180 L231 186 L217 192 Z" fill="#14121A"/>
+    <line x1="417" y1="186" x2="423" y2="186" stroke="#E8C878" stroke-width="6" stroke-linecap="round"/>
+    <line x1="417" y1="186" x2="423" y2="186" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M423 180 L437 186 L423 192 Z" fill="#14121A"/>
+    <line x1="623" y1="186" x2="629" y2="186" stroke="#E8C878" stroke-width="6" stroke-linecap="round"/>
+    <line x1="623" y1="186" x2="629" y2="186" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M629 180 L643 186 L629 192 Z" fill="#14121A"/>
+    <line x1="829" y1="186" x2="835" y2="186" stroke="#E8C878" stroke-width="6" stroke-linecap="round"/>
+    <line x1="829" y1="186" x2="835" y2="186" stroke="#14121A" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M835 180 L849 186 L835 192 Z" fill="#14121A"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+---
+layout: section
+section_key: projects
+title: Projects
+description: Open source security tools and experiments by Gal Weizman - Snow, LavaDome, ProtoTree, anti-debugging and realms security resources.
+---
+<ul class="cards">
+  {%- for p in site.data.projects %}
+  <li>
+    <a class="card-title" href="{{ p.url }}">{{ p.name }}</a>
+    <p>{{ p.blurb }}</p>
+    {%- if p.post %}<p class="card-more"><a href="{{ p.post }}">Read the write-up &rarr;</a></p>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>
+<h2 class="list-heading">Posts about my projects</h2>

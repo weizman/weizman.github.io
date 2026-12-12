@@ -1,4 +1,5 @@
 ---
+section: research
 enabled: true
 layout: post
 tags: Top,Vulnerabilities,Security,JavaScript,Research,Supply-Chain-Security,The-Client-Side,Browser,MetaMask,LavaMoat,Web3,Featured-on-X
@@ -7,6 +8,7 @@ url: https://weizman.github.io/
 date: 21/01/2024
 description: Debunking a recently published academic paper on browser wallets security proving browser wallets like MetaMask are in fact secure
 keywords: metamask, lavamoat, snow, browser, security, extensions, javascript, iframe, xss, supply chain, research, keylogging, csp
+thumb: /content/img/thumbs/browsers-wallet-security-debunk.jpg
 ---
 
 > Originally [posted on X](https://twitter.com/WeizmanGal/status/1747675790668685728)

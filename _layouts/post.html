@@ -1,32 +1,65 @@
 ---
 layout: default
 ---
+{%- assign tags = page.tags | join: '' | remove: ' ' | split: ',' -%}
+{%- assign section = site.sections | where: "key", page.section | first -%}
+<article class="entry">
+  <header class="entry-header">
+    <h1 class="entry-title">{{ page.title }}</h1>
+    <p class="entry-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {%- if page.authors %} &middot; {{ page.authors }}{% endif %}
+      {%- if section %} &middot; <a href="{{ section.url }}">{{ section.title }}</a>{% endif %}
+    </p>
+    {%- if tags.size > 0 %}
+    <p class="tags">
+      {%- for t in tags %}{% if t != "" %}<a href="/?tags={{ t }}">{{ t }}</a>{% endif %}{% endfor %}
+    </p>
+    {%- endif %}
+  </header>
 
-<div id="tags">
-  <span>Tags: </span>
-  <script src="/tags.js?tags={{ page.tags }}"></script>
-</div>
-<br><br>
-<div class="post">
-  <h1 class="post-title">{{ page.title }}</h1>
-  <span class="post-date">{{ page.date | date_to_string }}</span>
-  {{ content }}
-</div>
+  {%- comment -%}
+    Every post opens with an image:
+    - its `image` (cover), unless that same file already appears in the body;
+    - otherwise its `thumb`, unless the body already shows an image within its first ~120 words.
+  {%- endcomment -%}
+  {%- assign hero = nil -%}
+  {%- if page.image -%}
+    {%- if page.image contains "/" -%}{%- assign hero = page.image -%}{%- else -%}{%- assign hero = "/content/img/previews/" | append: page.image -%}{%- endif -%}
+    {%- assign hero_file = hero | split: "/" | last -%}
+    {%- if content contains hero_file -%}{%- assign hero = nil -%}{%- endif -%}
+  {%- elsif page.thumb -%}
+    {%- assign words_before_img = content | split: "<img" | first | strip_html | number_of_words -%}
+    {%- if words_before_img > 120 -%}{%- assign hero = page.thumb -%}{%- endif -%}
+  {%- endif -%}
+  {%- if hero %}
+  <figure class="hero"><img src="{{ hero }}" alt="" width="1200" height="630"></figure>
+  {%- endif %}
 
-<div class="related">
-  <h2>Related Posts</h2>
-  <ul class="related-posts">
-    {% for post in site.related_posts limit:6 %}
-      {% if post.enabled %}
-      <li>
-        <h3>
-          <a href="{{ post.url }}">
-            {{ post.title }}
-            <small>{{ post.date | date_to_string }}</small>
-          </a>
-        </h3>
-      </li>
-      {% endif %}
-    {% endfor %}
+  {%- if page.original_url %}
+  <aside class="origin">
+    Originally published on <strong>{{ page.original_site }}</strong>.
+    <a href="{{ page.original_url }}">Read the original &rarr;</a>
+  </aside>
+  {%- endif %}
+
+  <div class="entry-body">
+    {{ content }}
+  </div>
+</article>
+
+{%- if section %}
+{%- assign related = site.posts | where: "section", page.section | where: "enabled", true -%}
+<nav class="related" aria-label="More posts">
+  <h2>More {{ section.title | downcase }}</h2>
+  <ul>
+    {%- assign shown = 0 -%}
+    {%- for post in related %}
+      {%- if post.url != page.url and shown < 5 %}
+      <li><a href="{{ post.url }}">{{ post.title }}</a> <time>{{ post.date | date: "%Y" }}</time></li>
+      {%- assign shown = shown | plus: 1 -%}
+      {%- endif %}
+    {%- endfor %}
   </ul>
-</div>
+</nav>
+{%- endif %}

@@ -1,14 +1,17 @@
 ---
 layout: default
 ---
-
-<div id="tags">
-  <span>Tags: </span>
-  <script src="/tags.js?tags={{ page.tags }}"></script>
-</div>
-<br><br>
-<div class="page">
-  <h1 class="page-title"><a href="{{ page.url }}">{{ page.title }}</a></h1>
-  <h3>{{ page.date }}</h3>
-  {{ content }}
-</div>
+<article class="entry">
+  <header class="entry-header">
+    <h1 class="entry-title">{{ page.heading | default: page.title }}</h1>
+    {%- if page.date %}
+    <p class="entry-meta"><time>{{ page.date | date: "%B %-d, %Y" }}</time></p>
+    {%- endif %}
+  </header>
+  {%- if page.canonical and page.canonical contains "/20" %}
+  <aside class="origin">This is a copy of <a href="{{ page.canonical | replace: 'https://weizman.github.io', '' }}">the original post</a>.</aside>
+  {%- endif %}
+  <div class="entry-body">
+    {{ content }}
+  </div>
+</article>

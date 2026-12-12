@@ -1,43 +1,36 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en-us">
-
+<html lang="en">
   {% include head.html %}
+  <body{% if page.layout != 'post' and page.layout != 'page' or page.url == '/media/' %} class="wide"{% endif %}>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/">Gal Weizman</a>
+        <nav class="site-nav" aria-label="Sections">
+          {%- for s in site.sections %}
+          <a href="{{ s.url }}"{% if page.url == s.url or page.section == s.key %} aria-current="page"{% endif %}>{{ s.title }}</a>
+          {%- endfor %}
+          <a href="/media/"{% if page.url == '/media/' %} aria-current="page"{% endif %}>Media</a>
+          <a href="/videos/"{% if page.url == '/videos/' %} aria-current="page"{% endif %}>Videos</a>
+        </nav>
+      </div>
+    </header>
 
-  <body>
-    <script>
-      const items = ['08', '09', '0a', '0b', '0c', '0d', '0e', '0f'];
-      const item = items[Math.floor(Math.random()*items.length)];
-      document.body.classList.add('theme-base-' + item);
-    </script>
-    <script>
-      document.addEventListener('DOMContentLoaded', () => {
-        document.querySelectorAll('h1,h2,h3,h4,h5,h6,h7,em').forEach(h => {
-            if (h.tagName === 'EM') {
-              h.id = h.textContent.split(' ').join('-');
-            }
-            h.oldText = h.textContent;
-            h.newText = '( # )' + h.textContent;
-            h.oldOpacity = h.style.opacity;
-            h.newOpacity = 0.5;
-            h.oldCursor = h.style.cursor;
-            h.newCursor = 'pointer';
-            h.addEventListener('click', () => location.hash = h.id);
-            h.addEventListener('mouseover', () => h.firstChild.before('# '));
-            h.addEventListener('mouseover', () => h.style.opacity = h.newOpacity);
-            h.addEventListener('mouseover', () => h.style.cursor = h.newCursor);
-            h.addEventListener('mouseout', () => h.firstChild.remove());
-            h.addEventListener('mouseout', () => h.style.opacity = h.oldOpacity);
-            h.addEventListener('mouseout', () => h.style.cursor = h.oldCursor);
-        });
-      });
-    </script>
-
-
-    {% include sidebar.html %}
-
-    <div class="content container">
+    <main id="main" class="wrap">
       {{ content }}
-    </div>
+    </main>
 
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>&copy; {{ site.time | date: "%Y" }} Gal Weizman</span>
+        <span class="links">
+          <a href="https://x.com/{{ site.author.x }}">X</a>
+          <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+          <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+          <a href="/atom.xml">RSS</a>
+        </span>
+      </div>
+    </footer>
+    <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
   </body>
 </html>

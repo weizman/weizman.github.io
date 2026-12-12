@@ -1,0 +1,860 @@
+{
+ "/": {
+  "sha256": "e463529fe105afa8156e141533ec20d8d0a33d0bbffeadfc4cf6d96d391f4b16",
+  "title": "Gal Weizman · Blog",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "Home",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2019/12/18/js-anti-debug-1/": {
+  "sha256": "59137e8e462ae108c113a03989797191aa11567ea6454529b76a19df3318a77c",
+  "title": "Javascript Anti Debugging - Abusing SourceMappingURL · Gal Weizman",
+  "description": "Abusing SourceMappingURL feature can allow attackers to create one of the strongest Cross Browsers Javascript Anti Debugging techniques that was ever seen. In this post I walk through the discovery and explain why this finding is so powerful and important to be aware of.",
+  "keywords": "browsers, anti debugging, javascript, web, security, csp, SourceMappingURL, research, debugger, devtools",
+  "canonical": null,
+  "og_title": "Javascript Anti Debugging - Abusing SourceMappingURL",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2020/02/02/events/": {
+  "sha256": "dd295682bb30c9231d515d133d60b3479f0a82af1e1ed237f447090e290eb925",
+  "title": "unload And beforeunload Events And How To Easily Debug Them Both! · Gal Weizman",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "unload And beforeunload Events And How To Easily Debug Them Both!",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2020/02/02/list-events/": {
+  "sha256": "9ddcfa843692da89fa86720b8569dccdd15e1c7efc422db5f824b271def8b4e8",
+  "title": "List EVERY event that exists in the browser · Gal Weizman",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "List EVERY event that exists in the browser",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2020/02/14/whatsapp-vuln/": {
+  "sha256": "710335562067b35f043b7343e7e2212485e3a332a60c57a7a87f6fee51926f96",
+  "title": "CVE-2019-18426 - WhatsApp Vulnerabilities Disclosure - Open Redirect + CSP Bypass + Persistent XSS + FS read permissions + potential for RCE · Gal Weizman",
+  "description": "WhatsApp Vulnerabilities Disclosure - Open Redirect + CSP Bypass + Persistent XSS + FS read permissions + potential for RCE! A super critical vulnerability discovery and breakdown to learn from and be aware of. Here's how it looks like when a highly used b2c product leaves so many users so vulnerable to a number of client side vulnerabilities.",
+  "keywords": "whatsapp, vulnerability, csp, open redirect, xss, rce, research, exploit, bounty",
+  "canonical": null,
+  "og_title": "CVE-2019-18426 - WhatsApp Vulnerabilities Disclosure - Open Redirect + CSP Bypass + Persistent XSS + FS read permissions + potential for RCE",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2020/09/02/csp-vuln/": {
+  "sha256": "7d29235d5d29eb081dbe6273d5e6495ac9cc10c1173601bae609f40a87444db5",
+  "title": "CVE-2020-6519 - Chromium 83 Zero Day Full CSP Bypass Cross Platforms · Gal Weizman",
+  "description": "This is the story of how I found and helped Google patch a vulnerability in Chrome browser that could have allowed attackers to fully bypass CSP rules since Chrome 73 (March 2019), and how researching it taught me that today's CSP mechanism design is the reason no one uses CSP correctly and therefore many of the biggest websites in the world are exposed to this vulnerability.",
+  "keywords": "chromium, exploit, vulnerability, CSP, javascript, web, security",
+  "canonical": null,
+  "og_title": "CVE-2020-6519 - Chromium 83 Zero Day Full CSP Bypass Cross Platforms",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2021/07/18/securely-snow-across/": {
+  "sha256": "bde6397d66e325ebe028f08695519966a8177b023a50f52f7e69bc94f3a25629",
+  "title": "My contribution attempt to the browser javascript supply chain attack problem · Gal Weizman",
+  "description": "Today I share my",
+  "keywords": "browser, javascript, supply chain attack, security, xss, securely, snow, across",
+  "canonical": null,
+  "og_title": "My contribution attempt to the browser javascript supply chain attack problem",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2021/09/01/js-anti-debug-2/": {
+  "sha256": "f284e24ae041b45cd5522b20917b0d0bb8c963cbe3e94df6487784302782b45c",
+  "title": "Javascript Anti Debugging - Abusing Chromium Devtools Scope Pane · Gal Weizman",
+  "description": "Abusing the Chromium Devtools Scope Pane can allow execution of Javascript by the devtools while the main thread is paused by the debugger. A walk through a very interesting discovery that JavaScript security researcher should very much be aware of.",
+  "keywords": "browsers, anti debugging, javascript, web, security, devtools, scope, research, debugger",
+  "canonical": null,
+  "og_title": "Javascript Anti Debugging - Abusing Chromium Devtools Scope Pane",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2022/10/28/what-is-a-realm-in-js/": {
+  "sha256": "4ae76ecc4caef0781e6c7419bacfd3d1e1462c9abbe8e0d92ad73a3cbfcd3d97",
+  "title": "What is a realm in JavaScript? · Gal Weizman",
+  "description": "Realms are an old concept in the JavaScript ecosystem, but with the rise of supply chain types of attacks realms became a powerful tool for attackers to bypass well known browser runtime security tools. In order to address this concern, we first must understand - what is a realm in JavaScript?",
+  "keywords": "research, realms, security, iframe, window, JavaScript",
+  "canonical": null,
+  "og_title": "What is a realm in JavaScript?",
+  "og_image": "https://weizman.github.io/content/img/previews/realms.jpg",
+  "robots": null
+ },
+ "/2022/11/18/snow-into-metamask/": {
+  "sha256": "817e16cd4eaa95924ce5019608e5a3e97e81b2bee08b509f99f80628af925a68",
+  "title": "Integrating Snow ❄️ into MetaMask 🦊 · Gal Weizman",
+  "description": "Here's why our very own Snow JS, a browser security technology, should be integrated into the MetaMask browser extension. We explain the problem of supply chain attacks and how LavaMoat, a technology used by MetaMask, provides a layer of defense against such attacks. However, LavaMoat's protection is limited to the main realm, and Snow is proposed as a tool to extend this protection to all child realms. Snow aims to provide a second layer of security to enhance the app's defense against supply chain attacks.",
+  "keywords": "research, realms, security, iframe, window, JavaScript, MetaMask, LavaMoat, Snow, supply chain attacks",
+  "canonical": null,
+  "og_title": "Integrating Snow ❄️ into MetaMask 🦊",
+  "og_image": "https://weizman.github.io/content/img/previews/snow-metamask-2.jpg",
+  "robots": null
+ },
+ "/2022/11/19/realms-sec/": {
+  "sha256": "7fe7a2c2a0b5c0b306db18f1b356211ed84ae64c206a7c96fb21e010f5ace9b7",
+  "title": "Realms Security [𝕏] · Gal Weizman",
+  "description": "Let's understand realms security",
+  "keywords": "research, realms, security, iframe, window, JavaScript",
+  "canonical": null,
+  "og_title": "Realms Security [𝕏]",
+  "og_image": "https://weizman.github.io/content/img/previews/realms.jpg",
+  "robots": null
+ },
+ "/2023/01/04/intro-snow/": {
+  "sha256": "45b7e13534c558e926db1ead5ea4d865574d9d922f79fc231ad1c60d7064437b",
+  "title": "Introducing Snow ❄️ [𝕏] · Gal Weizman",
+  "description": "Introducing Snow JS, a JavaScript security tool for securing same origin realms as part of the MetaMask LavaMoat security toolbox",
+  "keywords": "research, realms, security, iframe, window, JavaScript",
+  "canonical": null,
+  "og_title": "Introducing Snow ❄️ [𝕏]",
+  "og_image": "https://weizman.github.io/content/img/previews/realms.jpg",
+  "robots": null
+ },
+ "/2023/04/09/snyk-xss/": {
+  "sha256": "3325d14073b5ff830f4324cc648013a8b36994f9bd49c1969175d6c1fc4c3151",
+  "title": "CVE-2023-1767 - Stored XSS on Snyk Advisor service can allow full fabrication of npm packages health score [𝕏] · Gal Weizman",
+  "description": "A stored XSS in Snyk Advisor (domain:snyk.io) allowed me to fabricate the health score granted for packages in my control, which I leveraged into making it seem as my",
+  "keywords": "snyk, security, xss, npm, javascript, markdown, hackers",
+  "canonical": null,
+  "og_title": "CVE-2023-1767 - Stored XSS on Snyk Advisor service can allow full fabrication of npm packages health score [𝕏]",
+  "og_image": "https://weizman.github.io/content/img/previews/snyk.png",
+  "robots": null
+ },
+ "/2023/04/10/snyk-xss/": {
+  "sha256": "e312f3e4195c91325c5c08c9c643fe0e8276b587ac64083014fed621fe270dab",
+  "title": "CVE-2023-1767 - Stored XSS on Snyk Advisor service can allow full fabrication of npm packages health score · Gal Weizman",
+  "description": "A stored XSS in Snyk Advisor (domain:snyk.io) allowed me to fabricate the health score granted for packages in my control, which I leveraged into making it seem as my",
+  "keywords": "snyk, security, xss, npm, javascript, markdown, hackers",
+  "canonical": null,
+  "og_title": "CVE-2023-1767 - Stored XSS on Snyk Advisor service can allow full fabrication of npm packages health score",
+  "og_image": "https://weizman.github.io/content/img/previews/snyk.png",
+  "robots": null
+ },
+ "/2023/05/14/lavatube-intro/": {
+  "sha256": "d2b19b71839c884d4d477e47ad1b04a0c6e3f8fd4420074b2e21a4927cbde64d",
+  "title": "LavaTube - Expermintal JS tool for recursively walk through ??? · Gal Weizman",
+  "description": "???",
+  "keywords": "javascript, web, browser, lavamoat, research, prototype, chain, recursive",
+  "canonical": null,
+  "og_title": "LavaTube - Expermintal JS tool for recursively walk through ???",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2023/06/23/n-clob/": {
+  "sha256": "d6b64b0068385dfdd71a90986b11e1dc7beb2e4ae51db20810a8bdc91319ad8a",
+  "title": "DOM Clobbering - but with numbers?! [𝕏] · Gal Weizman",
+  "description": "An interesting edge case of DOM Clobbering when using a number instead of a string",
+  "keywords": "DOM Clobbering, browser, security, javascript, research, XSS",
+  "canonical": null,
+  "og_title": "DOM Clobbering - but with numbers?! [𝕏]",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2023/06/30/scuttling/": {
+  "sha256": "2a5745858d9d44d9d2d0b7c73c81a51a708843fb697260661cf79d00bba0449d",
+  "title": "MetaMask JavaScript Security Stack (Part 1 - scuttling) [𝕏] · Gal Weizman",
+  "description": "A series exploring the JavaScript security stack of the MetaMask browser wallet (part 1 - LavaMoat scuttling)",
+  "keywords": "metamask, lavamoat, snow, browser, security, extensions, javascript, iframe, xss, supply chain, research, keylogging, csp, scuttling",
+  "canonical": null,
+  "og_title": "MetaMask JavaScript Security Stack (Part 1 - scuttling) [𝕏]",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2023/07/07/snow/": {
+  "sha256": "f55806a3383c944f35f62e45792cecc82488f845afe4babe7f642be78d061531",
+  "title": "MetaMask JavaScript Security Stack (Part 2 - Snow) [𝕏] · Gal Weizman",
+  "description": "A series exploring the JavaScript security stack of the MetaMask browser wallet (part 2 - LavaMoat Snow)",
+  "keywords": "metamask, lavamoat, snow, browser, security, extensions, javascript, iframe, xss, supply chain, research, keylogging, csp, snow, iframe",
+  "canonical": null,
+  "og_title": "MetaMask JavaScript Security Stack (Part 2 - Snow) [𝕏]",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2023/07/14/snow/": {
+  "sha256": "c8ea75a192796fdd6f77b2df054907d22027ed7ed2ec5604d32f445aa3f8888c",
+  "title": "MetaMask JavaScript Security Stack (Part 3 - Snow) [𝕏] · Gal Weizman",
+  "description": "A series exploring the JavaScript security stack of the MetaMask browser wallet (part 3 - LavaMoat Snow)",
+  "keywords": "metamask, lavamoat, snow, browser, security, extensions, javascript, iframe, xss, supply chain, research, keylogging, csp, scuttling, snow, iframe",
+  "canonical": null,
+  "og_title": "MetaMask JavaScript Security Stack (Part 3 - Snow) [𝕏]",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2023/07/27/proto-tree/": {
+  "sha256": "3e4dd9165b17d789cd16081e8c52391afb71a1e3afa2a8561360412450923c04",
+  "title": "Proto Tree 🌳 - A Way to Observe the JS Prototype Chain [𝕏] · Gal Weizman",
+  "description": "The JavaScript prototype chain is complicated and hard to study, so shouldn't there be an online tool for that already?",
+  "keywords": "browser, security, javascript, research, prototype, chain",
+  "canonical": null,
+  "og_title": "Proto Tree 🌳 - A Way to Observe the JS Prototype Chain [𝕏]",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2023/08/03/snow-stops-playing-nice/": {
+  "sha256": "e801de7ade3cba9d614f6496e39efa6a968c31f590ffe8b9d58144c8f7944535",
+  "title": "Snow stops playing nice - security first at the cost of everything else · Gal Weizman",
+  "description": "Today marks a big day in the life of Snow ❄️, where we come to the mature realization that in order for the project to stop chasing defensive security it has to take some bold steps at the cost of adoption and functional behaviour. Here, I attempt to lay out the process of trying, failing and learning the hard truth the hard way, and what should be our steps forward to find real security for same origin realms.",
+  "keywords": "browsers, javascript, web, security, csp, research, Snow, iframe",
+  "canonical": null,
+  "og_title": "Snow stops playing nice - security first at the cost of everything else",
+  "og_image": "https://weizman.github.io/content/img/previews/snow-stops-playing-nice.jpg",
+  "robots": null
+ },
+ "/2023/09/28/the-same-origin-concern/": {
+  "sha256": "6fac9772063505aacc05ae6ba14653636c6dcae22e70f796d7430c017092b000",
+  "title": "The Same Origin Concern · Gal Weizman",
+  "description": "This document focuses on the “same origin concern”, describing the lack of control apps have over new realms that rise under their own origin, as well as its implications on their safety, how current efforts to address it fail and what browsers can do to help ship a secure and performant solution for the problem",
+  "keywords": "CSP, javascript, web, security, realms, iframe, browser, sop, supply chain, composability",
+  "canonical": null,
+  "og_title": "The Same Origin Concern",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2023/10/03/w3c-realms/": {
+  "sha256": "0651a729de85c0138378217944d154234f7063a0fb1747fc26f2258f010c14a0",
+  "title": "The Same Origin Concern - presenting to W3C [𝕏] · Gal Weizman",
+  "description": "In 2023 on behalf of the MetaMask LavaMoat security team we have presented to W3C about the same origin concern and how we recommend addressing it",
+  "keywords": "browser, security, javascript, research, snow, realms, sop, origin",
+  "canonical": null,
+  "og_title": "The Same Origin Concern - presenting to W3C [𝕏]",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2023/11/14/anti-debug-3/": {
+  "sha256": "6c3b0c49017d71cdc7833fbc86060fca7961ae92da8ac4964106e9edc7eb3cd3",
+  "title": "Javascript Anti Debugging - Crashing the Devtools [𝕏] · Gal Weizman",
+  "description": "Best way to prevent someone from researching and debugging your malicious code? Probably by just crashing it! This was possible up until recently, learn more",
+  "keywords": "anti-debug, browser, security, javascript, research, chrome, crash, devtools",
+  "canonical": null,
+  "og_title": "Javascript Anti Debugging - Crashing the Devtools [𝕏]",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2024/01/21/browsers-wallet-security-debunk/": {
+  "sha256": "a4cbd849ffb5de0ecb2beab9c6a54715a6a31ea0dbaf5a866edad80e3f2daf21",
+  "title": "MetaMask Wallet Security Threat Model - The Browser's Prespective [𝕏] · Gal Weizman",
+  "description": "Debunking a recently published academic paper on browser wallets security proving browser wallets like MetaMask are in fact secure",
+  "keywords": "metamask, lavamoat, snow, browser, security, extensions, javascript, iframe, xss, supply chain, research, keylogging, csp",
+  "canonical": null,
+  "og_title": "MetaMask Wallet Security Threat Model - The Browser's Prespective [𝕏]",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/2024/02/10/client-side-future/": {
+  "sha256": "35e90ce97a1427b34a23add384a5ba8629eae8229d7d607011e9fb47093aa70d",
+  "title": "Is client side security dead - or a crucial part of the future? · Gal Weizman",
+  "description": "Client side security is a niche tech field that seems to be unneeded for the most part. As someone who's very passionate about it, that's something that's hard for me to accept. After Shubham Shah addressed this topic in his tweet, I elaborate into the mixed feelings I have with this field, as well as present my take on the industry and most importantly, strongly argue why I think client side security isn't dying - but in fact is more crucial now than was ever before.",
+  "keywords": "research, security, JavaScript, Web3, supply chain attacks, web, iframe, metamask, lavamoat, origin, dom, client side",
+  "canonical": null,
+  "og_title": "Is client side security dead - or a crucial part of the future?",
+  "og_image": "https://weizman.github.io/content/img/previews/clientside.jpg",
+  "robots": null
+ },
+ "/2024/12/04/same-origin-realms-practical-usage/": {
+  "sha256": "08eb35644c8db5699a86cbf3633ce527244760e249854eeab150286449807901",
+  "title": "What same origin iframes are used for? · Gal Weizman",
+  "description": "iframes can either share the origin of their embedder or not. While cross-origin iframes are highly useful and are well-used across the web, what are same-origin iframes used for? Aside for malicious ways to use such iframes, are there any legitimate use cases for them? This research will focus on finding the answer to this question",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "What same origin iframes are used for?",
+  "og_image": "https://weizman.github.io/content/img/previews/iframes.png",
+  "robots": null
+ },
+ "/2026/05/07/the-rest-of-the-iceberg/": {
+  "sha256": "759e4e8fad2f0dafb9810a0d93f10f44b386f70b65de6b3af87b25cdb7a70fb5",
+  "title": "The Rest of the Iceberg - Everything We've Missed About the Browser Extensions Attack Surface · Gal Weizman",
+  "description": "Everyone frames extensions as a threat to websites, but that's just the tip of the iceberg. I'd like to break down three overlooked attack classes - WAX, XAB, and XAOS - that reshape how I think about browser and endpoint security.",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "The Rest of the Iceberg - Everything We've Missed About the Browser Extensions Attack Surface",
+  "og_image": "https://weizman.github.io/content/img/previews/iceberg1.jpg",
+  "robots": null
+ },
+ "/404.html": {
+  "sha256": "8b172e48116fa4312b3ba1ae7d48410966af91fbe3e9d8e992a56a479a3526c3",
+  "title": "404: Page not found · Gal Weizman",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "404: Page not found",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/LICENSE.md": {
+  "sha256": "94ac8c0a43d63a8b3d9db9d6b06b2fee56442ead37ec1d2157cdf77b295b618f"
+ },
+ "/README.md": {
+  "sha256": "104baa8fd4df2810001b9dc2f96bbae5b67cda05e1151825e947a3e15b51c98d"
+ },
+ "/ads.txt": {
+  "sha256": "2bd00d803cc636cd1ca5dde68b99f09bb041588459d4dea8592e6b4c62431961"
+ },
+ "/assets/css/style.css": {
+  "sha256": "38ec41b2a4c4765872f17ff3b131f560da97704113ee4f7dc884a643c8628fca"
+ },
+ "/atom.xml": {
+  "sha256": "c9ee05da05fd2de7b3adbd7f3f945119f6c0908ba93a8ab3a5b6dbea02264f72"
+ },
+ "/content/img/1.jpg": {
+  "sha256": "6e6dd65608fe572d5f62aa3beca88ace1f60f8fe5572b272a5e1f77c81f2fbaa"
+ },
+ "/content/img/1a.jpg": {
+  "sha256": "6c66ec7491bc487c7bf6ef1ff326800807412de4f243f48d4c7bc2baa7bb468f"
+ },
+ "/content/img/2-1.gif": {
+  "sha256": "b8ce1461396cbb4fb52e502393d155f8da9ab02cef97da2eb7493b40cb68c02c"
+ },
+ "/content/img/2-1.jpg": {
+  "sha256": "9082851bf3f1fdc2e1822a95c1672966a6fa85f5171f7553b857b0ed9bab096f"
+ },
+ "/content/img/2-1.mkv": {
+  "sha256": "b3325eb900390a79b7261f66876bacc5a87589ed649f563387441150635ca63e"
+ },
+ "/content/img/2-2.gif": {
+  "sha256": "8f508ce4e0da25c179eb51742570c9b2c78809e3c3ed91221842195df144b54f"
+ },
+ "/content/img/2-2.jpg": {
+  "sha256": "44325a1416e1d1aff86b3465ee9f3f0984a0d52030e45cb876308ef3b3c95b49"
+ },
+ "/content/img/2-2.mkv": {
+  "sha256": "be46d60b3899af603d99e62bdddee8cd688bb05bfeb73f0c52725980ddbce7fb"
+ },
+ "/content/img/2.jpg": {
+  "sha256": "58fdaa14d7b2bca46873e30c84d3e719baecd97cf8246bc630399e023e1b77f2"
+ },
+ "/content/img/2a.jpg": {
+  "sha256": "627f3b8c659e22f16d84c88d74efce4b284fbf001025a122589768f36c03d9bd"
+ },
+ "/content/img/3.jpg": {
+  "sha256": "5875ad53aeda159f85b160145dea833d89b92983a521df0c4f2e57c4dcfed841"
+ },
+ "/content/img/4.jpg": {
+  "sha256": "bd134bd554e3666782e1cff4d53f998556227f8d1ef914bcaf85d62fcf2b9440"
+ },
+ "/content/img/4a.jpg": {
+  "sha256": "e77ef6e0cc2a53cce0b4ba9e45bd95ce2f1c8d4725ea6afa4089b51740d15823"
+ },
+ "/content/img/5.jpg": {
+  "sha256": "0a856648e92bcae3ec769b3aa3de037ddab3e032291653743cd69507fd5ccc6d"
+ },
+ "/content/img/5a.gif": {
+  "sha256": "fc4859e921ac6b3624e6b84a2854c495ab0538aeb8116c661a76e7963113fce7"
+ },
+ "/content/img/6.jpg": {
+  "sha256": "e197c17f2cfcf23995c4e31ae76bbc62d6780000a844b35715f0412cc21e8b8f"
+ },
+ "/content/img/7.jpg": {
+  "sha256": "2189872b436a40db1f0c749c0d96149c0e6257f5f8a8a678f4170a7964bfa46b"
+ },
+ "/content/img/8.jpg": {
+  "sha256": "1dd3e081aa8be0150e5eb79189bd95bef5d34969bf5313d98b9438848fd128f5"
+ },
+ "/content/img/9.jpg": {
+  "sha256": "a26aacf3be96eac31e3428ca7270840c525f74d1e0ac0eed4d05fc9393506cd1"
+ },
+ "/content/img/chromium-source-1.png": {
+  "sha256": "31edaf59d9dd798e50cb477a034e8e6b7e790d80ebc56ace59f9c969092f5f28"
+ },
+ "/content/img/chromium-source-10.png": {
+  "sha256": "010217921d41bf6510c3e40279f4f04e481de7b1b43f16c402386a31eb3f9809"
+ },
+ "/content/img/chromium-source-11.png": {
+  "sha256": "fb6537fc8c3eb264c998914df268b04315c3c886b6ac8fc4b2da096334a8a5a1"
+ },
+ "/content/img/chromium-source-12.png": {
+  "sha256": "0e519c6b4aa7a61f262d8701fbb48bb9c77b4571ae2bdf00870c85a594679155"
+ },
+ "/content/img/chromium-source-13.png": {
+  "sha256": "80c61c667bd76961c140ff24a063bf868a03ca79faa7dfa3d99f8fa208729032"
+ },
+ "/content/img/chromium-source-14.png": {
+  "sha256": "36823f6eb7b12822cfda5da2f65be35bdbd30593ab54e43c9eb63975dc2a7247"
+ },
+ "/content/img/chromium-source-15.png": {
+  "sha256": "b61e7eb0c2c2f9658a4ce77c754e0798d532db51b76124468a10f5bf1ac6bd0b"
+ },
+ "/content/img/chromium-source-16.png": {
+  "sha256": "00ae05d242eee5bc7262e3e9a0fd7a12e59fd1e367fa31b0897e8e089c34b9f5"
+ },
+ "/content/img/chromium-source-17.png": {
+  "sha256": "f28b1b8f123b132f2bfc72905d5afd922540718396b5d621b3b3737a1f3dc79e"
+ },
+ "/content/img/chromium-source-18.png": {
+  "sha256": "61ef9155b81ae174dfc5a36a53f54797eb824802fa1290974c6e33fb3ce08a38"
+ },
+ "/content/img/chromium-source-2.png": {
+  "sha256": "e289af22fb083a3ec15b3731ef3e4ac10086b03b418096c3dde6b02160fbcaa9"
+ },
+ "/content/img/chromium-source-3.png": {
+  "sha256": "520fed8c7f771069b3efa4cab42b5cce195540a3fd279f69e48bf460e80917f6"
+ },
+ "/content/img/chromium-source-4.png": {
+  "sha256": "966dd7f7582f554fa4aceabdcda247ae28ab4b294035f2405769be21d7320275"
+ },
+ "/content/img/chromium-source-5.png": {
+  "sha256": "24e5418fee3580d2276168ea86794dd2391a25a2f4d2a91810da13ba2efe1fab"
+ },
+ "/content/img/chromium-source-6.png": {
+  "sha256": "8ce5a297520a147a929915226abd0830f15675e48259404d416bfe38f789d3bd"
+ },
+ "/content/img/chromium-source-7.png": {
+  "sha256": "48e168662de9df9d9c017fab80fff82b6c8548ac00f5ce19ba320587fd21457a"
+ },
+ "/content/img/chromium-source-8.png": {
+  "sha256": "d03ac44e6010631fd347e950fb0dce05e52659ea8b3eeed7b811b9161a346c46"
+ },
+ "/content/img/chromium-source-9.png": {
+  "sha256": "476b781fb66ebe432a14c3ea01a0690af8bc035436c3b7f421d5cd26d2e07fc6"
+ },
+ "/content/img/every-event-ui.jpg": {
+  "sha256": "3ecd5b0306d039a38f6f1de04a66c6f0cf52a629eff270a8253fe1f69e34bbc9"
+ },
+ "/content/img/facebook.png": {
+  "sha256": "fe58e46c7f80f741a0cad0f328112dab1bc3805726bbed6ba77676507c06a6a2"
+ },
+ "/content/img/github.png": {
+  "sha256": "1356da5abf44c43326687f6134d8c0643464e545cf7ab5606f40408e0fc24aa9"
+ },
+ "/content/img/gmail.png": {
+  "sha256": "d38073b300a0d681a9679206ccc0082be2ac166accd13fd978fede385a690a27"
+ },
+ "/content/img/gpt.png": {
+  "sha256": "8bf2102fac3ac29764523ffdcc2d3e10c2fd08630d574f2dee60969e86653514"
+ },
+ "/content/img/iceberg1.jpg": {
+  "sha256": "f7add351d232dea9af79df80bb638bff886f906dd259102fc855c6d39bbe222f"
+ },
+ "/content/img/iceberg2.jpg": {
+  "sha256": "4ae3a951b6349302c6dfc1b539131229a611969547241a95e1235684ba6e02fe"
+ },
+ "/content/img/iceberg3.jpg": {
+  "sha256": "cdd6cd3dbb4e5f7f593b211dda9d724c848c66f68f338c86bab4edd95316255c"
+ },
+ "/content/img/iceberg4.jpg": {
+  "sha256": "9e62cb4f421e1dda751f594599a7899e769cb3cc49508cf2cc705330dcb5826d"
+ },
+ "/content/img/iceberg5.jpg": {
+  "sha256": "676e1ed0e416e701189652b54b2870e2354b82f7ff20091a651ec17ccc5699b9"
+ },
+ "/content/img/iceberg6.jpg": {
+  "sha256": "b14aef57fe50053ba7dc08b4eeec00ddcae0569827a8cf7f6e321f3eded214e5"
+ },
+ "/content/img/linkedin.jpg": {
+  "sha256": "96cec7fb4aba296cbbc1a8cea7ee31e0fc55a89e9bd8b52721e1386d00f6125f"
+ },
+ "/content/img/medium.png": {
+  "sha256": "43742fe21fcb131dd1bd8abcf59e7a675850e18b3d6c9218174c255baea04856"
+ },
+ "/content/img/pp.jpeg": {
+  "sha256": "daa10baabc67d40cde7559b66bc3221842992f3b0c8bc3cd77d76e053a252ec5"
+ },
+ "/content/img/previews/clientside.jpg": {
+  "sha256": "f5c11ea5bdd42cbeee1977a46f0d4c9bd9c049958f2b5d5778a9bff8bcf8adc1"
+ },
+ "/content/img/previews/iceberg1.jpg": {
+  "sha256": "f7add351d232dea9af79df80bb638bff886f906dd259102fc855c6d39bbe222f"
+ },
+ "/content/img/previews/iframes.png": {
+  "sha256": "de774aa1dd8ee51ae65e7280cdabc3a26843e945c25f696a3892590f1cdfe415"
+ },
+ "/content/img/previews/realms.jpg": {
+  "sha256": "f3cb3b5b3f536b98109366de420c3bef1e839b079d7ab9b721f7f5f5337d59dc"
+ },
+ "/content/img/previews/snow-lavamoat.png": {
+  "sha256": "7cf33780a820a7684f79d686c45d076dd252e4520a863d54bb306c4974f12fb5"
+ },
+ "/content/img/previews/snow-metamask-2.jpg": {
+  "sha256": "802e1fa4685c32ca3f9a1f3636832593503113ea1e12094f18aa186bc0874701"
+ },
+ "/content/img/previews/snow-metamask.png": {
+  "sha256": "1eab1dbfac5ecb074939eec0cc7af64e62c2a0b995ecd995977111dedcf18ff5"
+ },
+ "/content/img/previews/snow-stops-playing-nice.jpg": {
+  "sha256": "04bc751720ca24113856bc9ab39c82a906513112a07456ff70da9ca4ba06b3f7"
+ },
+ "/content/img/previews/snyk.png": {
+  "sha256": "23813238c88696ce055bdb08363e09607ba3fa9d51cf369a4cb0d9205878e82f"
+ },
+ "/content/img/snow-mm.gif": {
+  "sha256": "2f203869ef0f41a0e6e632fa568b04c93f64a308e76e02b4f2a3f6730a2deb0e"
+ },
+ "/content/img/snyk1.png": {
+  "sha256": "27ec01da5318a1daa92852bf2596b11ee451dd274af637eb98b2e84f9df92f44"
+ },
+ "/content/img/snyk2.png": {
+  "sha256": "68c925a5f007f260f6438bcd9aa58ba3d3e881a2479bf6af528357f5231c7c6d"
+ },
+ "/content/img/snyk3.gif": {
+  "sha256": "a96626cf998c931c758634de07a10f5058db128fef8d9bc45f228a7a7a0717b1"
+ },
+ "/content/img/twitter.png": {
+  "sha256": "00b0fd89ee054869cb71cc17bb367438c59885557f68daf0c9a4b8906077239b"
+ },
+ "/content/pdf/The same origin concern.pdf": {
+  "sha256": "4bf493c875db369660c3ba23915b5b3de3f2fca3af6cdcee493c8bbf6a0a3178"
+ },
+ "/content/pdf/x": {
+  "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+ },
+ "/page-about/": {
+  "sha256": "6bfa32e188c623cdcab6a101b864da38d7c34a3f1e6a58c0a9f4473e63082431",
+  "title": "Gal Weizman · Gal Weizman",
+  "description": "Browser javascript internals expert, specializing in web and client side security",
+  "keywords": "Gal, Weizman, Browser, javascript, security, web, 8200, research",
+  "canonical": null,
+  "og_title": "Gal Weizman",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/page-csp-vuln/": {
+  "sha256": "423a2cd39b0abafae32416b64d83c7f3b76ae908688b669bf944543b9f5b1ae1",
+  "title": "CVE-2020-6519 - Chromium 83 Zero Day Full CSP Bypass Cross Platforms · Gal Weizman",
+  "description": "Chromium 83 Zero Day Full CSP Bypass Cross Platforms",
+  "keywords": "chromium, exploit, vulnerability, CSP, javascript, web, security",
+  "canonical": "https://weizman.github.io/2020/09/02/csp-vuln/",
+  "og_title": "CVE-2020-6519 - Chromium 83 Zero Day Full CSP Bypass Cross Platforms",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/page-js-anti-debug-1/": {
+  "sha256": "3bfe75f7b5a4b0f129d51dc8230b111f89c2e291fd3d1285f565488ef8ae064e",
+  "title": "Javascript Anti Debugging - Abusing SourceMappingURL · Gal Weizman",
+  "description": "Abusing SourceMappingURL feature can allow attackers to create one of the strongest Cross Browsers Javascript Anti Debugging techniques",
+  "keywords": "browsers, anti debugging, javascript, web, security, csp, SourceMappingURL, research, debugger, devtools",
+  "canonical": "https://weizman.github.io/2019/12/18/js-anti-debug-1/",
+  "og_title": "Javascript Anti Debugging - Abusing SourceMappingURL",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/page-js-anti-debug-2/": {
+  "sha256": "bf520ad1a44607c2925855269e5df257ada2c1661fbbc7b8a28c25d421307450",
+  "title": "Javascript Anti Debugging - Abusing Chromium Devtools Scope Pane · Gal Weizman",
+  "description": "Abusing the Chromium Devtools Scope Pane can allow execution of Javascript by the devtools while the main thread is paused by the debugger",
+  "keywords": "browsers, anti debugging, javascript, web, security, devtools, scope, research, debugger",
+  "canonical": "https://weizman.github.io/2021/09/01/js-anti-debug-2/",
+  "og_title": "Javascript Anti Debugging - Abusing Chromium Devtools Scope Pane",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/page-public/": {
+  "sha256": "57e82ec609c72b09b65e54c5813d410975603cdfae1e4f4edd48ec520dd754d7",
+  "title": "Gal Weizman - External Media · Gal Weizman",
+  "description": "External media by Gal Weizman including discoveries, interviews, lectures, talks and more",
+  "keywords": "Gal, Weizman, Browser, javascript, security, web, research, discoveries, interviews, lectures, talks",
+  "canonical": null,
+  "og_title": "Gal Weizman - External Media",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/page-securely-snow-across/": {
+  "sha256": "e2b090d405ad1a56e68ceca478357dee719f1b3a5fdf91f83e178483a8f40274",
+  "title": "My contribution attempt to the browser javascript supply chain attack problem · Gal Weizman",
+  "description": "Introducing Securely, Snow and Across to help fight browser javascript supply chain attacks",
+  "keywords": "browser, javascript, supply chain attack, security, xss, securely, snow, across",
+  "canonical": "https://weizman.github.io/2021/07/18/securely-snow-across/",
+  "og_title": "My contribution attempt to the browser javascript supply chain attack problem",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/page-snow-into-metamask/": {
+  "sha256": "509c08281182bfc64d9f45293d10711cfeadd30b111f560d861c7c6988d3d35e",
+  "title": "Integrating Snow ❄️ into MetaMask 🦊 · Gal Weizman",
+  "description": "Argument in favor of integrating LavaMoat's Snow into MetaMask",
+  "keywords": "research, realms, security, iframe, window, JavaScript, MetaMask, LavaMoat, Snow, supply chain attacks",
+  "canonical": "https://weizman.github.io/2022/11/18/snow-into-metamask/",
+  "og_title": "Integrating Snow ❄️ into MetaMask 🦊",
+  "og_image": "https://weizman.github.io/content/img/previews/snow-metamask-2.jpg",
+  "robots": null
+ },
+ "/page-what-is-a-realm-in-js/": {
+  "sha256": "999654f09585fd26a7b27a75c57515179396e7f22d05d9bb1a6acc55c8db896a",
+  "title": "What is a realm in JavaScript? · Gal Weizman",
+  "description": "Realms are an old concept in the JavaScript ecosystem, but with the rise of supply chain types of attacks realms became a powerful tool for attackers to bypass well known browser runtime security tools. In order to address this concern, we first must understand - what is a realm in JavaScript?",
+  "keywords": "research, realms, security, iframe, window, JavaScript",
+  "canonical": "https://weizman.github.io/2022/10/28/what-is-a-realm-in-js/",
+  "og_title": "What is a realm in JavaScript?",
+  "og_image": "https://weizman.github.io/content/img/previews/realms.jpg",
+  "robots": null
+ },
+ "/page-whatsapp-vuln/": {
+  "sha256": "12e52d6c9f496d190e88c11dae3c74fa5e089ba1ff23054721dbc1f547688c27",
+  "title": "CVE-2019-18426 - WhatsApp Vulnerabilities Disclosure - Open Redirect + CSP Bypass + Persistent XSS + FS read permissions + potential for RCE · Gal Weizman",
+  "description": "WhatsApp Vulnerabilities Disclosure - Open Redirect + CSP Bypass + Persistent XSS + FS read permissions + potential for RCE",
+  "keywords": "whatsapp, vulnerability, csp, open redirect, xss, rce, research, exploit, bounty",
+  "canonical": "https://weizman.github.io/2020/02/14/whatsapp-vuln/",
+  "og_title": "CVE-2019-18426 - WhatsApp Vulnerabilities Disclosure - Open Redirect + CSP Bypass + Persistent XSS + FS read permissions + potential for RCE",
+  "og_image": "https://weizman.github.io/content/img/previews/",
+  "robots": null
+ },
+ "/public/alert.js": {
+  "sha256": "d1e77c80253c0b3bf97d1d8d3135f5e3ea7720b4b798b3778a56b5bd5424f72a"
+ },
+ "/public/alert2.js": {
+  "sha256": "942fa4b5c2f4a27f8e7856554d1ac321aa4de1758f86115c5d1367c1e2edc12e"
+ },
+ "/public/alert3.js": {
+  "sha256": "f971173b09e281ecdef3310b2977a2e1c56b7db7da8bac27e5f2f66425ec2cdd"
+ },
+ "/public/alert4.js": {
+  "sha256": "97c8db4b8856be6758fa58bbf064c8c645301dae571c054617e7baed7d9cfa32"
+ },
+ "/public/alert5.js": {
+  "sha256": "14fdfcb251636f8e8a744b776fcef62d7c627ea5e9f8fee584076ce87fb3c363"
+ },
+ "/public/alert6.js": {
+  "sha256": "b10989dd695fdeb76f2f544f95cd3a7b611d6ba212cf5a84a0ec844afe2e7c33"
+ },
+ "/public/apple-touch-icon-144-precomposed.png": {
+  "sha256": "4c92a93f6ac1f0f2a038737276b2ced7f3ace4174b4d10c4f703fde0bb39dcf7"
+ },
+ "/public/copy-clipboard-test.html": {
+  "sha256": "947a3f92492b5f810836bda9344733e0ede83d7e054111f6be25021a1f1bfa0e",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/cpu.html": {
+  "sha256": "c41d1276da6cc37f865208ebad3738784ac813b0bf778af0e8211c50677044dd",
+  "title": "CPU Monitor",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/css/extra.css": {
+  "sha256": "8d576b73db1559100d6db49740d888f0ac44957fbbde37299053958fbbbf7b10"
+ },
+ "/public/css/hyde.css": {
+  "sha256": "7d9e3dc219e2b305f190059cd1100a44c8ac4a8d0986e1669ff683b90316223c"
+ },
+ "/public/css/poole.css": {
+  "sha256": "6233a9f39ddbe1623f15b565515a34c46813cac484e245980882cbcae3a6a530"
+ },
+ "/public/css/syntax.css": {
+  "sha256": "491475f8fdf68434f0c0085a0352afa7608a00596f3b2f52093067e8fac74fe0"
+ },
+ "/public/demo-temp.html": {
+  "sha256": "7e45ec43b63eeae8c07e38d8a814d0827c8dc73dca727c3d3198cfc269bc0362",
+  "title": "Video + Microphone Access",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/disclosure-policy.html": {
+  "sha256": "5c1f459db1f62ac9613621f10cd6ffa1bf2cf2fd538e12d1b93ea7e71f794bdd",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/download-file.html": {
+  "sha256": "d4920fb80400730cdce4d8bd7d904ac08fc1ae06d2a20688f5392b6ee53b3158",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/download-file.js": {
+  "sha256": "c726216d2a344a317d7b4157c2723554b1e32a250f8534a1dfcbeccf272e3125"
+ },
+ "/public/download-test.html": {
+  "sha256": "fb13a12691a4b872ac4820606b38a57767d776b5db0d6fe98d1b486f8ffb8662",
+  "title": "PoC",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/favicon.ico": {
+  "sha256": "a8a0e4ee5c5f299d7ae3c4cc4847aa2e002c692f27137522b47269e40b43dc26"
+ },
+ "/public/help.js": {
+  "sha256": "669add48129d0d3b422003ba9e1c8bb47cb7750d755524a5bfe078ed2061d142"
+ },
+ "/public/image.png": {
+  "sha256": "6830f7afaea3c021e17efa3f8608bc22f0d87c1ecd04c6fabd7ce7f1485897c5"
+ },
+ "/public/integration.html": {
+  "sha256": "d45c1aa84b60f1001182755e783010a18af8bab5c789a44a21faabdb7f1c3eea",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/parse-json.html": {
+  "sha256": "2627cde8b120888c5e28e0437c5a5db557ec8c11e5b3f39bb36448b573be21ba",
+  "title": "Object Viewer",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/password-manager-abc-analytics.html": {
+  "sha256": "b759efbc7432319bb0fb445cd9b16ae4c209e809da34a34b0fe62ebb8d9cb2e4",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/password-manager-abc-analytics.js": {
+  "sha256": "6b63b739d9d2b6c71572fd1c09a94868e7a3773bfedf089ecf87a9b0e6d0da90"
+ },
+ "/public/phh.html": {
+  "sha256": "01c7dc171683406c5709bcd73203b92265aabb2d1a459897cc8202a646b05efb",
+  "title": "פחחח",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/redirect.html": {
+  "sha256": "efe6b57196cd69f4bd9b5136bda0fe9c7bb6accbaa6869645ec5e7ef37a37f53",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/run-anything-via-post-message.html": {
+  "sha256": "8b3b4d9f6fd6f7875b99edfc7b8b3451f1fa77813f21faecfa619a2807f727a2",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/run.js": {
+  "sha256": "c2d5aaf9f00090755a9a53eea5d9f21a2373c8a9c2aa55809f47d43c9973a03d"
+ },
+ "/public/service.js": {
+  "sha256": "bfaa015a89a6fbb3725d88961ecff03328ef6b554beb50fa654184b939c5f00a"
+ },
+ "/public/service2.js": {
+  "sha256": "5a567b303dd2af62fb973d16c06c98d59cda40c3d9688ad9578c0a5bb18def16"
+ },
+ "/public/sign-in.html": {
+  "sha256": "10c5f09b0cbe3ff664c4ed47b167510724db4a96ba2a82945939f8039accc525",
+  "title": "Login",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/signal.html": {
+  "sha256": "755b5e2a6494523f27c8618dab686dcbc4f4c1244c82b2f7c9348b55c2138889",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/signal2.html": {
+  "sha256": "f0fccb96220970ff9068bb0c14a8b03f775d34329c6a0ca3e097b53178df0b65",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/signal3.html": {
+  "sha256": "025e04b6c455e9cad5ff71c0fb88f808f20931804b32da5a3c49aca0d6a2a5d7",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/some-img.png": {
+  "sha256": "4995e974b89c2b502a39193e04a367df1ea1aac5110aff24cc310263c7575024"
+ },
+ "/public/temp-delete.html": {
+  "sha256": "02e2123a4ca662a281618fc10565c76c75d852b66561354aef22b3d36bc16dc3",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/temp-html-delete.html": {
+  "sha256": "bc74b35629c019224b439d745e582c5760ec2f6c33f81025bb9a7fc3342bfdf2",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/test-local.html": {
+  "sha256": "1aa6261124c84f0d328f9f7582580c7b7aceb48cff56eedb7bdde8a646e4a7a0",
+  "title": "",
+  "description": "",
+  "keywords": "",
+  "canonical": null,
+  "og_title": "",
+  "og_image": null,
+  "robots": null
+ },
+ "/public/try.js": {
+  "sha256": "432c6d8ab6490174f7a8b8113db03126749759554cc7da6bfed5490419494e81"
+ },
+ "/robots.txt": {
+  "sha256": "1b63116c9e826a4184b18aea794b85c68e4a6557fd4a3f4534f3c65d4f5fe0a5"
+ },
+ "/sitemap.xml": {
+  "sha256": "3807c689a4b9545025f47726f5a7ac0b997b84bd5f502909d9bfdef6a952a5cb"
+ },
+ "/tags.js": {
+  "sha256": "96808be35a1cebef8292ddb318fad3313de51316bacbe9b7e95882b18ef9bfef"
+ }
+}

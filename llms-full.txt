@@ -1,0 +1,18 @@
+---
+layout: null
+permalink: /llms-full.txt
+---
+# Gal Weizman - all posts as plain text
+# Index: {{ site.url }}/llms.txt
+{% assign posts = site.posts | where: "enabled", true %}{% for post in posts %}
+================================================================================
+# {{ post.title }}
+URL: {{ site.url }}{{ post.url }}
+Date: {{ post.date | date: "%Y-%m-%d" }}{% if post.section %}
+Section: {{ post.section }}{% endif %}{% if post.original_url %}
+Original: {{ post.original_url }} ({{ post.original_site }}){% endif %}{% if post.description %}
+Summary: {{ post.description | strip_html | strip_newlines }}{% endif %}
+
+{{ post.content | replace: "</p>", "&#10;&#10;" | replace: "<br>", "&#10;" | replace: "</li>", "&#10;" | replace: "</h2>", "&#10;&#10;" | replace: "</h3>", "&#10;&#10;" | replace: "</pre>", "&#10;&#10;" | strip_html | replace: "&#10;", "
+" | replace: "&amp;", "&" | replace: "&lt;", "<" | replace: "&gt;", ">" | replace: "&quot;", '"' | replace: "&#39;", "'" }}
+{% endfor %}

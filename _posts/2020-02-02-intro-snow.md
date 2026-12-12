@@ -1,4 +1,5 @@
 ---
+section: projects
 enabled: true
 layout: post
 tags: Browser,Top,JavaScript,Research,Security,Supply-Chain-Security,The-Client-Side,MetaMask,LavaMoat,Featured-on-X
@@ -9,6 +10,7 @@ description: Introducing Snow JS, a JavaScript security tool for securing same o
 keywords: research, realms, security, iframe, window, JavaScript
 image: realms.jpg
 
+thumb: /content/img/thumbs/intro-snow.jpg
 ---
 
 

@@ -87,8 +87,8 @@ Could this be how malware is sophistically distributed now? Through loose penetr
 <br>
 To mitigate exposure, refer to the main blog for instructions on how to remove the extensions<br>
 <br>
-* MaXSS technical analysis - <a href="https://x.com/WeizmanGal/status/2065064139353907468?s=20">https://x.com/WeizmanGal/status/2065064139353907468?s=20</a><br>
-* Spyder technical analysis - <a href="https://x.com/WeizmanGal/status/2065062671649587532?s=20">https://x.com/WeizmanGal/status/2065062671649587532?s=20</a></p>
+* MaXSS technical analysis - <a href="#maxss---maxai-lets-any-site-run-code-in-any-other-site-uxss">MaXSS technical thread</a><br>
+* Spyder technical analysis - <a href="#spyder---siderai-lets-any-site-click-and-type-in-any-other-site-uxsg">Spyder technical thread</a></p>
 <p class="tweet-link"><a href="https://x.com/WeizmanGal/status/2065064557249286651">View on X</a></p>
 </div>
 <div class="tweet">
@@ -115,7 +115,7 @@ Read the technical analysis below 🧵</p>
 <div class="tweet">
 <p>²If you&#x27;re missing some context, you may want to first read through the main post which focuses on the scope of this research and what is SiderAI Chrome extension<br>
 <br>
-<a href="https://x.com/WeizmanGal/status/2065060237950775350">https://x.com/WeizmanGal/status/2065060237950775350</a><br>
+<a href="#overview">Spyder &amp; MaXSS thread</a><br>
 <br>
 In SiderAI, the vulnerability is aggressively irresponsible</p>
 <p class="tweet-link"><a href="https://x.com/WeizmanGal/status/2065062673578869141">View on X</a></p>
@@ -228,7 +228,7 @@ Read the technical analysis below 🧵</p>
 <div class="tweet">
 <p>²If you&#x27;re missing some context, you may want to first read through the main post which focuses on the scope of this research and what is MaxAI Chrome extension<br>
 <br>
-<a href="https://x.com/WeizmanGal/status/2065060237950775350">https://x.com/WeizmanGal/status/2065060237950775350</a><br>
+<a href="#overview">Spyder &amp; MaXSS thread</a><br>
 <br>
 In MaxAI, the vulnerability was suspiciously straightforward</p>
 <p class="tweet-link"><a href="https://x.com/WeizmanGal/status/2065064141107118094">View on X</a></p>
@@ -289,7 +289,7 @@ The gist of it? Use it against an origin by:<br>
 <p class="tweet-link"><a href="https://x.com/WeizmanGal/status/2065064162753925378">View on X</a></p>
 </div>
 <div class="tweet">
-<p>¹⁰(Read more on DinNer Serving here <a href="https://x.com/WeizmanGal/status/2028897144439226539?s=20">https://x.com/WeizmanGal/status/2028897144439226539?s=20</a>)<br>
+<p>¹⁰(Read more on DinNer Serving here <a href="/2026/03/02/glic-jack/#part-2---exploitation-with-dnr-only-dinner-serving">DinNeR Serving thread</a>)<br>
 <br>
 Since &quot;declarativeNetRequest&quot; was in the list of APIs invocable via MaxAI&#x27;s &quot;RUN_BACKGROUND_FUNCTION&quot;, malicious websites could easily deploy DinNeR Serving to make arbitrary code run under any origin - aka UXSS</p>
 <p class="tweet-link"><a href="https://x.com/WeizmanGal/status/2065064164670759084">View on X</a></p>

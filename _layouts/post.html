@@ -10,6 +10,7 @@ layout: default
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
       {%- if page.authors %} &middot; {{ page.authors }}{% endif %}
       {%- if section %} &middot; <a href="{{ section.url }}">{{ section.title }}</a>{% endif %}
+      <span class="save-pdf" hidden> &middot; <button type="button" data-print>Save as PDF</button></span>
     </p>
     {%- if tags.size > 0 %}
     <p class="tags">
@@ -46,6 +47,7 @@ layout: default
   <div class="entry-body">
     {{ content }}
   </div>
+  <p class="print-src">{{ page.url | absolute_url }}</p>
 </article>
 
 {%- if section %}

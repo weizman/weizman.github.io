@@ -102,7 +102,7 @@ Perhaps these flaws were the result of the Vibe coding era? If so, here’s anot
 
 I wonder how this angle will play out
 
-Part of my research into WAX class is now public for you to dig deeper [https://x.com/WeizmanGal/status/2065060237950775350?s=20](https://x.com/WeizmanGal/status/2065060237950775350?s=20)
+Part of my research into WAX class is now public for you to dig deeper [Spyder & MaXSS thread](/2026/06/11/spyder-maxss/)
 
 ## **Class XAB**
 
@@ -122,7 +122,7 @@ And this really bugs me - how is it that browsers & plugins security companies n
 
 The premise with which they work is “your employees install more extensions than you would imagine,” meaning their starting point was already having an extension installed - why only focus on extension-to-website damage and not explore extension-to-browser damage? Especially when this field is so fruitful?
 
-Accepting this challenge, I was able to identify a novel class of attacks that extensions were able to deploy against browsers, which also gave birth to a novel attack technique I recently covered, coined [DiNneR Serving](https://x.com/WeizmanGal/status/2028897144439226539?s=20), in my recent [GlicJack](https://x.com/WeizmanGal/status/2028472131802001591?s=20) vulnerability discovery in Google Chrome
+Accepting this challenge, I was able to identify a novel class of attacks that extensions were able to deploy against browsers, which also gave birth to a novel attack technique I recently covered, coined [DiNneR Serving](/2026/03/02/glic-jack/#part-2---exploitation-with-dnr-only-dinner-serving), in my recent [GlicJack](/2026/03/02/glic-jack/) vulnerability discovery in Google Chrome
 
 I was able to perform different instances of this class **against 5 of the most popular browsers in the world, totaling over 20k$ in bounties**
 

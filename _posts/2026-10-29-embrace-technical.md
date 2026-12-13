@@ -20,7 +20,7 @@ thumb: /content/img/thumbs/2026-10-29-embrace-technical.jpg
 - They do not share one bug; they share one pattern: each **enriched its embedded browser beyond what a normal browser allows**, and those enrichments undermined the traditional threat model - as agent input, as the authority on a tab’s own address, or as reach onto the host.
 - We name this class **EMBRACE** (an **EM**bedded **BR**owser trusted like a real one), with three variants: **Arbitrary Code Execution** (Cursor), **Arbitrary Content Exfiltration** (Claude Desktop, Codex, VS Code) and **Arbitrary Context Emulation** (GitHub Copilot).
 - This post is a technical deep dive into these vulnerabilities and their exploitation.
-  - For the main story, read further [here](https://forever.security/blog/embrace-hacking-5-ai-assistants-embedded-browsers/).
+  - For the main story, read further [here](/2026/10/29/embrace/).
 
 ## Impacted Harnesses
 

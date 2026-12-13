@@ -21,7 +21,7 @@ thumb: /content/img/thumbs/2026-09-16-bragjack-technical.jpg
 - These classes of impact were mostly achievable by a [Prompt Forcing](https://x.com/WeizmanGal/status/2019079533505478696?s=20) attack, which was possible via varying instances of security flaws.
 - This research was found effective against Gemini Live in Chrome, Perplexity Comet, Microsoft Edge Actions, Opera Neon, and Claude in Chrome, yielding **20,000$** in bounties and **2 CVEs** assigned.
 - This post is a technical deep dive into these vulnerabilities and their exploitations.
-  - For the main story, read further [here](https://forever.security/blog/bragjack-hijacking-5-browsers-via-built-in-ai-assistants/).
+  - For the main story, read further [here](/2026/09/16/bragjack/).
 
 ## Impacted Browsers
 
@@ -73,7 +73,7 @@ A key component of all 5 attacks is DNR permissions. Broadly, they allow extensi
 1. **Weaken** security headers - such as `Content-Security-Policy`, `X-Frame-Options`, etc, that may interfere with the next stage;
 2. **Execute** code by Redirecting JavaScript resources - make a request to `good.com/a.js` to serve `bad.com/b.js`.
 
-DiNneR Serving ([which I wrote about before](https://x.com/WeizmanGal/status/2028897144439226539)) is the technique that abuses the combination of these two narratives to attack other browsers/extensions by injecting JS code into privileged contexts. This is because the former weakens the context by canceling security rules usually served via headers, which then allows the latter to hijack a resource the context tries to load and replace it with an unexpected one. If this sounds confusing, the examples below should help with grounding it.
+DiNneR Serving ([which I wrote about before](/2026/03/02/glic-jack/#part-2---exploitation-with-dnr-only-dinner-serving)) is the technique that abuses the combination of these two narratives to attack other browsers/extensions by injecting JS code into privileged contexts. This is because the former weakens the context by canceling security rules usually served via headers, which then allows the latter to hijack a resource the context tries to load and replace it with an unexpected one. If this sounds confusing, the examples below should help with grounding it.
 
 ![Five steps: a privileged page has a Content-Security-Policy; the extension removes security headers; the page loads browser.com/init.js; the extension redirects that script to evil.com/xss.js; xss.js executes in the privileged context.](/content/img/forever/dinner-serving-current.CrxU1vrL_139DcY.svg)
 

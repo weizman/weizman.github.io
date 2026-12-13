@@ -5,18 +5,15 @@
   thumb: /content/img/thumbs/2026-09-16-bragjack.jpg
   year: 2026
   text: >-
-    Hijacked the built-in AI agents of five browsers (Chrome's Gemini, Edge, Perplexity Comet, Opera Neon
-    and Claude in Chrome) from one ordinary extension, without prompt injection.
-    Two CVEs (CVE-2026-0628, CVE-2026-55945) and bounties from Google, Microsoft, Anthropic, Perplexity and Opera.
-    [Write-up](/2026/09/16/bragjack/) · [8 press articles](/media/?research=BragJack), incl. Fox News, The Hacker News and BleepingComputer ·
-    [BSidesTLV 2026 talk](https://www.youtube.com/watch?v=znyIUZRsLxQ)
+    Hijacked the built-in AI agents of five major browsers from one ordinary extension, earning two CVEs.
+    [Write-up](/2026/09/16/bragjack/) · [8 press articles](/media/?research=BragJack), incl. Fox News and The Hacker News ·
+    [BSidesTLV talk](https://www.youtube.com/watch?v=znyIUZRsLxQ)
 
 - title: GlicJack - CVE-2026-0628
   thumb: /content/img/thumbs/2026-03-02-glic-jack.jpg
   year: 2026
   text: >-
-    High-severity Chrome vulnerability: an extension could take over the Gemini Live in Chrome panel and use it
-    to reach local files, screenshots, the camera and the microphone. Rewarded $7,000 by Google.
+    High-severity Chrome flaw letting an extension take over the Gemini Live panel, rewarded $7,000 by Google.
     [Write-up](/2026/03/02/glic-jack/) · [6 press articles](/media/?research=GlicJack), incl. Forbes and The Register
 
 - title: WhatsApp - CVE-2019-18426
@@ -39,32 +36,28 @@
   thumb: /content/img/thumbs/2026-10-29-embrace.jpg
   year: 2026
   text: >-
-    Vulnerabilities in the browsers embedded in five desktop AI coding assistants: Cursor, GitHub Copilot, Codex,
-    VS Code and Claude Desktop, up to code execution on the host.
+    Hacked the browsers embedded in five desktop AI coding assistants, up to code execution on the host.
     [Write-up](/2026/10/29/embrace/) · [press](/media/?research=EMBRACE), incl. The Register
 
 - title: ThisBash
   thumb: /content/img/thumbs/2026-11-04-thisbash.jpg
   year: 2026
   text: >-
-    A browser extension escaping the browser to run code on the operating system through Claude Dispatch.
+    A browser extension escaping to run code on the operating system through Claude Dispatch.
     [Write-up](/2026/11/04/thisbash/) · [press](/media/?research=ThisBash), incl. The Register and The Hacker News
 
 - title: Downloads
   thumb: /content/img/thumbs/2026-10-22-downloads.jpg
   year: 2026
   text: >-
-    Documented live malware planting agent instructions (AGENTS.md) in users' Downloads folders to hijack
-    Codex and Claude Code.
+    Live malware planting AGENTS.md files in Downloads folders to hijack Codex and Claude Code.
     [Write-up](/2026/10/22/downloads/) · [press](/media/?research=Downloads), incl. BleepingComputer and Dark Reading
 
 - title: Snow
   thumb: /content/img/thumbs/snow-into-metamask.jpg
   year: 2021
   text: >-
-    Created Snow, a library that secures same-origin realms (iframes, popups) in the browser.
-    Snow was acquired by Consensys, became part of MetaMask's LavaMoat security toolbox and shipped in the MetaMask extension.
-    Presented the underlying "same origin concern" to the W3C in 2023.
+    Browser realm-security library, acquired by Consensys and shipped in the MetaMask extension.
     [Introducing Snow](/2023/01/04/intro-snow/) · [Snow in MetaMask](/2022/11/18/snow-into-metamask/) ·
     [W3C talk](/2023/10/03/w3c-realms/)
 
@@ -72,14 +65,13 @@
   thumb: /content/img/thumbs/talks.jpg
   year: 2021–2026
   text: >-
-    Talks at OWASP Global AppSec (2021, Dublin 2023, Lisbon 2024), BlueHat IL 2024, ReactNext 2024 and BSidesTLV 2026.
+    Talks at OWASP Global AppSec (2021, 2023, 2024), BlueHat IL, ReactNext and BSidesTLV.
     [All conference talks](/videos/?kind=conference)
 
 - title: JavaScript anti-debugging research
   thumb: /content/img/thumbs/js-anti-debug-1.jpg
   year: 2019–2023
   text: >-
-    Discovered new browser anti-debugging techniques, including abusing SourceMappingURL and the Chromium DevTools
-    scope pane, and maintains awesome-javascript-anti-debugging, the reference collection on the topic.
+    Discovered new browser anti-debugging techniques and maintains the reference collection on the topic.
     [SourceMappingURL](/2019/12/18/js-anti-debug-1/) · [Scope pane](/2021/09/01/js-anti-debug-2/) ·
     [awesome-javascript-anti-debugging](https://github.com/weizman/awesome-javascript-anti-debugging)

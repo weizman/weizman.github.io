@@ -208,7 +208,7 @@ mark { background: var(--accent-soft); color: inherit; }
 
 .save-pdf button { font: inherit; color: var(--muted); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 .save-pdf button:hover { color: var(--accent); }
-.print-src { display: none; }
+.print-src, .print-only { display: none; }
 
 /* "Save as PDF" uses the browser's print dialog: always light, no site chrome. */
 @media print {
@@ -221,7 +221,12 @@ mark { background: var(--accent-soft); color: inherit; }
   .entry-body img, .hero img { max-width: 100% !important; height: auto !important; }
   h1, h2, h3, h4 { break-after: avoid; }
   pre { white-space: pre-wrap; overflow-wrap: anywhere; }
-  iframe { display: none; }
+  iframe, .video, .twitter-tweet { display: none !important; }
+  .print-only { display: block; }
+  .embed-link { font-size: 10pt; color: var(--muted); overflow-wrap: anywhere; }
+  details { border: 0; padding: 0; }
+  details summary { list-style: none; cursor: auto; }
+  details summary::-webkit-details-marker { display: none; }
   .print-src { display: block; margin-top: 2rem; padding-top: .6rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 9pt; font-family: var(--mono); }
 }
 

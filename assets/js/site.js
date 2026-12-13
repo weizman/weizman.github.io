@@ -13,6 +13,32 @@
     el.querySelector('[data-print]').addEventListener('click', function () { window.print(); });
   });
 
+  // In print/PDF, embeds can't play: show a link in their place (CSS hides the embed itself).
+  document.querySelectorAll('.entry-body iframe[src^="http"]').forEach(function (f) {
+    var src = f.getAttribute('src'), m, href = src, label = 'Embedded content';
+    if ((m = src.match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]+)/))) { href = 'https://www.youtube.com/watch?v=' + m[1]; label = 'Video'; }
+    else if (/platform\.twitter\.com\/embed/.test(src) && (m = src.match(/[?&]id=(\d+)/))) { href = 'https://x.com/i/status/' + m[1]; label = 'Post on X'; }
+    var box = f.closest('.video, .twitter-tweet') || f;
+    var p = document.createElement('p');
+    p.className = 'print-only embed-link';
+    p.append(label + ': ');
+    var a = document.createElement('a');
+    a.href = href; a.textContent = href;
+    p.appendChild(a);
+    box.after(p);
+  });
+
+  // Print/PDF shows collapsed <details> expanded, then restores them.
+  var closedDetails = [];
+  window.addEventListener('beforeprint', function () {
+    closedDetails = [].slice.call(document.querySelectorAll('details:not([open])'));
+    closedDetails.forEach(function (d) { d.open = true; });
+  });
+  window.addEventListener('afterprint', function () {
+    closedDetails.forEach(function (d) { d.open = false; });
+    closedDetails = [];
+  });
+
   // Hover "#" anchors on headings that have ids.
   document.querySelectorAll('.entry-body :is(h2,h3,h4,h5,h6)[id]').forEach(function (h) {
     var a = document.createElement('a');

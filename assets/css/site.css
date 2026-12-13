@@ -204,9 +204,23 @@ mark { background: var(--accent-soft); color: inherit; }
   .highlight .nf, .highlight .fm, .highlight .nc { color: #8cb8f0; }
 }
 
+.save-pdf button { font: inherit; color: var(--muted); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.save-pdf button:hover { color: var(--accent); }
+.print-src { display: none; }
+
+/* "Save as PDF" uses the browser's print dialog: always light, no site chrome. */
 @media print {
-  .site-header, .site-footer, .related { display: none; }
-  body { background: #fff; color: #000; }
+  :root { --bg: #fff; --bg-soft: #f3f6f4; --text: #111; --muted: #555; --line: #ccc; --accent: #1d6b40; --accent-strong: #134d2d; --accent-soft: #eef5f0; --code-bg: #f4f6f4; --mark: #1d6b40; color-scheme: light; }
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; color: #111; font-size: 11pt; }
+  .site-header, .site-footer, .related, .save-pdf, .anchor, .tags { display: none !important; }
+  .wrap { max-width: none !important; padding: 0 !important; }
+  .entry-body img, figure, pre, blockquote, table, .tweet { break-inside: avoid; }
+  .entry-body img, .hero img { max-width: 100% !important; height: auto !important; }
+  h1, h2, h3, h4 { break-after: avoid; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+  iframe { display: none; }
+  .print-src { display: block; margin-top: 2rem; padding-top: .6rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 9pt; font-family: var(--mono); }
 }
 
 /* Old posts carry an inline `IMG { margin: 15px }` rule; on narrow screens that overflows the column. */

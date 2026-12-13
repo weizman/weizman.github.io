@@ -7,6 +7,12 @@
     em.id = em.textContent.split(' ').join('-');
   });
 
+  // "Save as PDF" on post pages opens the print dialog (shown only when JS runs).
+  document.querySelectorAll('.save-pdf').forEach(function (el) {
+    el.hidden = false;
+    el.querySelector('[data-print]').addEventListener('click', function () { window.print(); });
+  });
+
   // Hover "#" anchors on headings that have ids.
   document.querySelectorAll('.entry-body :is(h2,h3,h4,h5,h6)[id]').forEach(function (h) {
     var a = document.createElement('a');

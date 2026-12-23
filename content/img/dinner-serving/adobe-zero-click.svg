@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="476" viewBox="0 0 880 476" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="az-red" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#b02a37"/>
+    </marker>
+  </defs>
+  <rect width="880" height="476" fill="#ffffff"/>
+
+  <!-- browser window -->
+  <rect x="12" y="12" width="856" height="372" rx="12" fill="#e9ecef" stroke="#1a1a1a" stroke-width="2"/>
+  <path d="M13,50 H867 V371 a12,12 0 0 1 -12,12 H25 a12,12 0 0 1 -12,-12 Z" fill="#ffffff"/>
+  <line x1="13" y1="50" x2="867" y2="50" stroke="#c9ced3"/>
+  <circle cx="34" cy="31" r="5" fill="#b8bec4"/>
+  <circle cx="52" cy="31" r="5" fill="#b8bec4"/>
+  <circle cx="70" cy="31" r="5" fill="#b8bec4"/>
+  <text x="440" y="37" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">Browser</text>
+
+  <!-- attacker extension -->
+  <rect x="32" y="70" width="168" height="294" rx="8" fill="#f1f3f5" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="46" y="98" font-size="17" font-weight="700" fill="#1a1a1a">Extension</text>
+  <text x="46" y="118" font-size="13" fill="#555">attacker-controlled</text>
+
+  <rect x="44" y="150" width="144" height="92" rx="6" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="56" y="173" font-size="14" font-weight="700" fill="#1a1a1a">DNR RULE</text>
+  <text x="56" y="194" font-size="12.5" fill="#555">an Adobe script</text>
+  <text x="56" y="211" font-size="12.5" fill="#555">is served as</text>
+  <text x="56" y="230" font-size="12.5" font-family="Menlo, Consolas, monospace" fill="#b02a37">/served.js</text>
+
+  <text x="46" y="276" font-size="12" fill="#555">Holds only:</text>
+  <text x="46" y="294" font-size="11" font-family="Menlo, Consolas, monospace" fill="#1a1a1a">declarativeNetRequest</text>
+  <text x="46" y="311" font-size="12" fill="#555">+ acrobat.adobe.com</text>
+  <text x="46" y="338" font-size="12" font-weight="700" fill="#1a1a1a">No file access</text>
+
+  <!-- background tab: an ordinary website -->
+  <rect x="262" y="70" width="200" height="294" rx="8" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="278" y="98" font-size="17" font-weight="700" fill="#1a1a1a">Background tab</text>
+  <text x="278" y="118" font-size="12.5" font-family="Menlo, Consolas, monospace" fill="#555">acrobat.adobe.com</text>
+
+  <rect x="278" y="168" width="168" height="60" rx="5" fill="#fdecee" stroke="#b02a37" stroke-width="1.5"/>
+  <text x="290" y="193" font-size="15" font-weight="700" fill="#b02a37">served.js runs</text>
+  <text x="290" y="213" font-size="12" fill="#7d1d27">asks Adobe's extension</text>
+
+  <text x="278" y="276" font-size="12" fill="#555">An ordinary website,</text>
+  <text x="278" y="293" font-size="12" fill="#555">opened inactive when</text>
+  <text x="278" y="310" font-size="12" fill="#555">the browser starts.</text>
+
+  <!-- privileged page of the Adobe extension -->
+  <rect x="524" y="70" width="324" height="294" rx="8" fill="#e9ecef" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="540" y="97" font-size="17" font-weight="700" fill="#1a1a1a">Adobe Acrobat page</text>
+  <text x="540" y="116" font-size="12.5" font-family="Menlo, Consolas, monospace" fill="#555">chrome-extension://…/SidePanel</text>
+
+  <!-- embedded https iframe -->
+  <rect x="540" y="130" width="292" height="126" rx="6" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="556" y="153" font-size="16" font-weight="700" fill="#1a1a1a">https: iframe</text>
+  <text x="556" y="171" font-size="12.5" font-family="Menlo, Consolas, monospace" fill="#555">acrobat.adobe.com</text>
+
+  <rect x="556" y="182" width="260" height="60" rx="5" fill="#fdecee" stroke="#b02a37" stroke-width="1.5"/>
+  <text x="568" y="206" font-size="15" font-weight="700" fill="#b02a37">served.js runs here</text>
+  <text x="568" y="227" font-size="12" fill="#7d1d27">asks the page for <tspan font-family="Menlo, Consolas, monospace">file:///etc/hosts</tspan></text>
+
+  <!-- the page's own code -->
+  <rect x="540" y="304" width="292" height="46" rx="5" fill="#ffffff" stroke="#999"/>
+  <text x="552" y="332" font-size="12.5" fill="#1a1a1a"><tspan font-family="Menlo, Consolas, monospace">fetch(url)</tspan> for any URL the iframe names</text>
+
+  <!-- local disk, outside the browser -->
+  <rect x="640" y="412" width="208" height="52" rx="8" fill="#f1f3f5" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="656" y="435" font-size="15" font-weight="700" fill="#1a1a1a">Local disk</text>
+  <text x="656" y="453" font-size="12.5" font-family="Menlo, Consolas, monospace" fill="#555">/etc/hosts</text>
+
+  <!-- 1: extension opens the background tab -->
+  <line x1="200" y1="198" x2="258" y2="198" stroke="#b02a37" stroke-width="2.5" marker-end="url(#az-red)"/>
+  <circle cx="222" cy="198" r="11" fill="#b02a37"/>
+  <text x="222" y="203" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">1</text>
+  <text x="229" y="225" text-anchor="middle" font-size="10.5" fill="#7d1d27">opens tab</text>
+
+  <!-- 2: the tab asks Adobe's extension to open its panel page -->
+  <line x1="462" y1="198" x2="520" y2="198" stroke="#b02a37" stroke-width="2.5" marker-end="url(#az-red)"/>
+  <circle cx="484" cy="198" r="11" fill="#b02a37"/>
+  <text x="484" y="203" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">2</text>
+  <text x="493" y="225" text-anchor="middle" font-size="8.5" font-family="Menlo, Consolas, monospace" fill="#7d1d27">openNewTab</text>
+
+  <!-- 3: the iframe asks the page -->
+  <line x1="616" y1="256" x2="616" y2="300" stroke="#b02a37" stroke-width="2.5" marker-end="url(#az-red)"/>
+  <circle cx="594" cy="280" r="11" fill="#b02a37"/>
+  <text x="594" y="285" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">3</text>
+
+  <!-- 4: the page reads the file -->
+  <line x1="706" y1="350" x2="706" y2="408" stroke="#b02a37" stroke-width="2.5" marker-end="url(#az-red)"/>
+  <circle cx="684" cy="398" r="11" fill="#b02a37"/>
+  <text x="684" y="403" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">4</text>
+
+  <!-- 5: the bytes go back to the iframe -->
+  <line x1="770" y1="304" x2="770" y2="260" stroke="#b02a37" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#az-red)"/>
+  <circle cx="792" cy="280" r="11" fill="#b02a37"/>
+  <text x="792" y="285" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">5</text>
+
+  <!-- name -->
+  <text x="46" y="432" font-size="20" font-weight="700" fill="#1a1a1a">DiNneR Serving in Privileged Contexts</text>
+  <text x="46" y="454" font-size="13" fill="#555">Adobe Acrobat extension: zero-click arbitrary file read</text>
+</svg>

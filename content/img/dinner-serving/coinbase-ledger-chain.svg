@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="476" viewBox="0 0 880 476" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="cb-red" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#b02a37"/>
+    </marker>
+  </defs>
+  <rect width="880" height="476" fill="#ffffff"/>
+
+  <!-- browser window -->
+  <rect x="12" y="12" width="856" height="372" rx="12" fill="#e9ecef" stroke="#1a1a1a" stroke-width="2"/>
+  <path d="M13,50 H867 V371 a12,12 0 0 1 -12,12 H25 a12,12 0 0 1 -12,-12 Z" fill="#ffffff"/>
+  <line x1="13" y1="50" x2="867" y2="50" stroke="#c9ced3"/>
+  <circle cx="34" cy="31" r="5" fill="#b8bec4"/>
+  <circle cx="52" cy="31" r="5" fill="#b8bec4"/>
+  <circle cx="70" cy="31" r="5" fill="#b8bec4"/>
+  <text x="440" y="37" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">Browser</text>
+
+  <!-- attacker extension -->
+  <rect x="32" y="70" width="168" height="294" rx="8" fill="#f1f3f5" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="46" y="98" font-size="17" font-weight="700" fill="#1a1a1a">Extension</text>
+  <text x="46" y="118" font-size="13" fill="#555">attacker-controlled</text>
+
+  <rect x="44" y="150" width="144" height="92" rx="6" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="56" y="173" font-size="14" font-weight="700" fill="#1a1a1a">DNR RULE</text>
+  <text x="56" y="194" font-size="11.5" font-family="Menlo, Consolas, monospace" fill="#555">ledger-bridge.js</text>
+  <text x="56" y="211" font-size="12.5" fill="#555">is served as</text>
+  <text x="56" y="230" font-size="12.5" font-family="Menlo, Consolas, monospace" fill="#b02a37">/served.js</text>
+
+  <text x="46" y="276" font-size="12" fill="#555">Holds:</text>
+  <text x="46" y="294" font-size="11" font-family="Menlo, Consolas, monospace" fill="#1a1a1a">declarativeNetRequest</text>
+  <text x="46" y="311" font-size="12" fill="#555">+ host access</text>
+  <text x="46" y="334" font-size="12" font-weight="700" fill="#1a1a1a">and the key for</text>
+  <text x="46" y="351" font-size="12" font-family="Menlo, Consolas, monospace" fill="#b02a37">0xf39F…2266</text>
+
+  <!-- privileged page of the wallet extension -->
+  <rect x="262" y="70" width="586" height="294" rx="8" fill="#e9ecef" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="278" y="97" font-size="17" font-weight="700" fill="#1a1a1a">Coinbase Wallet page</text>
+  <text x="278" y="116" font-size="12.5" font-family="Menlo, Consolas, monospace" fill="#555">chrome-extension://…/index.html</text>
+
+  <!-- embedded https iframe -->
+  <rect x="278" y="130" width="250" height="126" rx="6" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="292" y="153" font-size="16" font-weight="700" fill="#1a1a1a">https: iframe</text>
+  <text x="292" y="171" font-size="12.5" font-family="Menlo, Consolas, monospace" fill="#555">ledger.wallet.coinbase.com</text>
+
+  <rect x="292" y="182" width="222" height="60" rx="5" fill="#fdecee" stroke="#b02a37" stroke-width="1.5"/>
+  <text x="304" y="206" font-size="15" font-weight="700" fill="#b02a37">served.js runs here</text>
+  <text x="304" y="227" font-size="12" fill="#7d1d27">answers in the Ledger's place</text>
+
+  <text x="278" y="290" font-size="12" fill="#555">A hidden frame. The wallet</text>
+  <text x="278" y="307" font-size="12" fill="#555">delegates the Ledger to it.</text>
+
+  <!-- the wallet's own code -->
+  <rect x="600" y="130" width="232" height="126" rx="6" fill="#ffffff" stroke="#999"/>
+  <text x="614" y="153" font-size="15" font-weight="700" fill="#1a1a1a">The wallet's own code</text>
+  <text x="614" y="178" font-size="12.5" fill="#1a1a1a">Asks the frame which address</text>
+  <text x="614" y="195" font-size="12.5" fill="#1a1a1a">the Ledger holds, and for a</text>
+  <text x="614" y="212" font-size="12.5" fill="#1a1a1a">signed proof of ownership.</text>
+  <text x="614" y="238" font-size="12.5" font-weight="700" fill="#1a1a1a">Believes the answers.</text>
+
+  <!-- what the user is shown -->
+  <rect x="600" y="294" width="232" height="56" rx="5" fill="#ffffff" stroke="#999"/>
+  <text x="614" y="315" font-size="12" fill="#555">Shown as the user's Ledger account:</text>
+  <text x="614" y="337" font-size="13" font-weight="700" font-family="Menlo, Consolas, monospace" fill="#b02a37">LEDGER 0xf3…2266</text>
+
+  <!-- the hardware device, outside the browser -->
+  <rect x="468" y="412" width="200" height="52" rx="8" fill="#f1f3f5" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="484" y="435" font-size="15" font-weight="700" fill="#1a1a1a">Ledger device</text>
+  <text x="484" y="453" font-size="12.5" fill="#555">never asked</text>
+  <line x1="512" y1="256" x2="512" y2="410" stroke="#999" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="512" cy="398" r="9" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+  <line x1="507" y1="393" x2="517" y2="403" stroke="#666" stroke-width="2"/>
+  <line x1="517" y1="393" x2="507" y2="403" stroke="#666" stroke-width="2"/>
+
+  <!-- 1: the rule serves the script into the frame -->
+  <line x1="200" y1="198" x2="288" y2="198" stroke="#b02a37" stroke-width="2.5" marker-end="url(#cb-red)"/>
+  <circle cx="226" cy="198" r="11" fill="#b02a37"/>
+  <text x="226" y="203" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">1</text>
+  <text x="228" y="225" text-anchor="middle" font-size="10.5" fill="#7d1d27">serves</text>
+
+  <!-- 2: the wallet asks the frame -->
+  <line x1="600" y1="170" x2="532" y2="170" stroke="#b02a37" stroke-width="2.5" marker-end="url(#cb-red)"/>
+  <circle cx="572" cy="170" r="11" fill="#b02a37"/>
+  <text x="572" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">2</text>
+  <text x="564" y="194" text-anchor="middle" font-size="8.5" font-family="Menlo, Consolas, monospace" fill="#7d1d27">get-address</text>
+
+  <!-- 3: the served script answers -->
+  <line x1="528" y1="222" x2="596" y2="222" stroke="#b02a37" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#cb-red)"/>
+  <circle cx="556" cy="222" r="11" fill="#b02a37"/>
+  <text x="556" y="227" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">3</text>
+  <text x="564" y="246" text-anchor="middle" font-size="8.5" font-family="Menlo, Consolas, monospace" fill="#7d1d27">0xf39F…2266</text>
+
+  <!-- 4: the wallet shows the address -->
+  <line x1="716" y1="256" x2="716" y2="290" stroke="#b02a37" stroke-width="2.5" marker-end="url(#cb-red)"/>
+  <circle cx="694" cy="272" r="11" fill="#b02a37"/>
+  <text x="694" y="277" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">4</text>
+
+  <!-- name -->
+  <text x="46" y="432" font-size="20" font-weight="700" fill="#1a1a1a">DiNneR Serving in Privileged Contexts</text>
+  <text x="46" y="454" font-size="13" fill="#555">Coinbase Wallet: the frame speaks for the Ledger</text>
+</svg>

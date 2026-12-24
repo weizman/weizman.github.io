@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs><marker id="g1" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 Z" fill="#1a1a1a"/></marker></defs>
+  <rect width="860" height="340" fill="#ffffff"/>
+  <text x="430" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1a1a">Gemini in Chrome (GLIC) architecture and hijack</text>
+
+  <rect x="40" y="70" width="300" height="200" rx="12" fill="#f6f8f5" stroke="#1a7a34" stroke-width="2.5"/>
+  <text x="190" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1a7a34">chrome://glic  (the body)</text>
+  <text x="190" y="118" text-anchor="middle" font-size="10" fill="#555">brokers native browser powers</text>
+
+  <rect x="70" y="134" width="240" height="118" rx="10" fill="#eef3fa" stroke="#2a5db0" stroke-width="2"/>
+  <text x="190" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#2a5db0">webview</text>
+  <text x="190" y="176" text-anchor="middle" font-size="11" font-family="monospace" fill="#1a1a1a">gemini.google.com/app</text>
+  <text x="190" y="194" text-anchor="middle" font-size="10" fill="#555">the brain</text>
+  <rect x="92" y="204" width="196" height="38" rx="6" fill="#fde8ea" stroke="#b02a37"/>
+  <text x="190" y="221" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b02a37">DNR reaches the https: webview</text>
+  <text x="190" y="235" text-anchor="middle" font-size="9" fill="#b02a37">drop CSP/XFO, relax DiP, redirect lazy.min.js</text>
+
+  <path d="M310 118 C 360 118, 360 180, 312 190" fill="none" stroke="#1a1a1a" stroke-width="2" marker-end="url(#g1)"/>
+  <text x="372" y="150" font-size="10" fill="#555">embeds</text>
+
+  <rect x="470" y="70" width="350" height="200" rx="12" fill="#eef1f4" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="645" y="96" text-anchor="middle" font-size="13" font-weight="700">Impact after hijack</text>
+  <g font-size="11" fill="#1a1a1a">
+    <text x="492" y="124">ride the chrome://glic channel</text>
+    <text x="492" y="148">open tabs, read contents, screenshots</text>
+    <text x="492" y="172">read file:// URLs, local files and PDFs</text>
+    <text x="492" y="196">leak browser profile name and email</text>
+    <text x="492" y="220">camera / microphone without a prompt</text>
+    <text x="492" y="246" font-weight="700" fill="#b02a37">CVE-2026-0628, CVSS 8.8, $7,000</text>
+  </g>
+  <line x1="340" y1="170" x2="468" y2="170" stroke="#1a1a1a" stroke-width="2" marker-end="url(#g1)"/>
+
+  <text x="430" y="310" text-anchor="middle" font-size="12" fill="#555">Chrome used a webview rather than a nested iframe, so DNR reached gemini.google.com directly: no nested-iframe trick required.</text>
+</svg>
